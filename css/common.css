@@ -1,4 +1,4 @@
-/* 01 컬러 스타일 */
+
 :root {
   --pink1: #FEDFE7;
   --main-color: #F25278;
@@ -6,7 +6,6 @@
   --brown: #8D5B4C;
   --text-color: #4A3328;
 
-  /* 공통 그리드 및 여백 */
   --container-width: 1728px;
   --page-margin: 96px;
   --section-padding: 144px;
@@ -16,7 +15,7 @@
   --title-gap: 15px;
 }
 
-/* 02 기본 태그 */
+/* 기본 스타일 */
 body {
   font-family: "Jua", sans-serif;
   font-size: 21px;
@@ -50,7 +49,7 @@ button {
   color: var(--text-color);
 }
 
-/* 영어 소제목 */
+/* 메인 영문 제목 */
 .main_subtitle {
   font-family: "Fredoka", sans-serif;
   font-size: 36px;
@@ -78,7 +77,7 @@ button {
   line-height: 30px;
 }
 
-/* 작가 소개 제목 */
+/* 섹션 제목 */
 .about_title {
   font-family: "Jua", sans-serif;
   font-size: 72px;
@@ -87,7 +86,6 @@ button {
   color: #633B48;
 }
 
-/* 작가 소개 문구 */
 .about_desc {
   font-family: "Noto Sans KR", sans-serif;
   font-size: 24px;
@@ -96,7 +94,7 @@ button {
   color: var(--brown);
 }
 
-/* 연도 숫자 */
+/* 연도별 기록 */
 .year_number {
   font-family: "Fredoka", sans-serif;
   font-size: 72px;
@@ -106,7 +104,6 @@ button {
   color: #633B48;
 }
 
-/* 연도 설명 */
 .year_label {
   font-family: "Jua", sans-serif;
   font-size: 21px;
@@ -115,7 +112,7 @@ button {
   color: #633B48;
 }
 
-/* 타임라인 보기 */
+/* 텍스트 버튼 */
 .timeline_link {
   font-family: "Jua", sans-serif;
   font-size: 21px;
@@ -127,7 +124,7 @@ button {
   gap: 9px;
 }
 
-/* 작가 이름 */
+/* 작가 프로필 */
 .profile_name {
   font-family: "Noto Sans KR", sans-serif;
   font-size: 21px;
@@ -136,7 +133,6 @@ button {
   color: #633B48;
 }
 
-/* 작가 계정명 */
 .profile_id {
   font-family: "Fredoka", sans-serif;
   font-size: 18px;
@@ -144,13 +140,11 @@ button {
   color: var(--brown);
 }
 
-/* 이름 옆 체크 표시 */
 .profile_check {
   font-size: 16px;
   color: var(--main-color);
 }
 
-/* 만화 출처 */
 .nagano_caption {
   font-family: "Noto Sans KR", sans-serif;
   font-size: 18px;
@@ -160,7 +154,7 @@ button {
   text-align: center;
 }
 
-/* 이전 작품과 세계관 소개 문구 */
+/* 작품 소개 */
 .works_desc {
   font-family: "Noto Sans KR", sans-serif;
   font-size: 24px;
@@ -169,7 +163,6 @@ button {
   color: var(--brown);
 }
 
-/* 작품 카드 제목 */
 .work_title {
   font-family: "Jua", sans-serif;
   font-size: 36px;
@@ -178,11 +171,19 @@ button {
   color: #633B48;
 }
 
-/* 작품 카드 설명 */
 .work_desc {
   font-family: "Noto Sans KR", sans-serif;
   font-size: 21px;
   font-weight: 400;
   line-height: 30px;
   color: var(--brown);
+}
+
+/* 캐릭터 제목 */
+.character_title {
+  font-family: "Jua", sans-serif;
+  font-size: 45px;
+  font-weight: 400;
+  line-height: 54px;
+  color: #633B48;
 }

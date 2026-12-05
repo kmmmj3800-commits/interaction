@@ -9,7 +9,7 @@
   color: #FFFFFF;
 }
 
-/* Welcome 배지 */
+/* 메인 소개 배지 */
 .welcome {
   width: 517px;
   height: 60px;
@@ -33,7 +33,7 @@
   padding: 3px 12px;
 }
 
-/* 메인 버튼 공통 디자인 */
+/* 공통 버튼 */
 .detail_button,
 .timeline_button {
   width: 197px;
@@ -43,39 +43,35 @@
   box-shadow: 0 9px 0 0 var(--main-color);
 }
 
-/* 상세보기 버튼 */
 .detail_button {
   background-color: var(--main-color);
   color: #FFFFFF;
   border: 3px solid #FFFFFF;
 }
 
-/* 타임라인 버튼 */
 .timeline_button {
   background-color: #FFFFFF;
   color: var(--main-color);
   border: 3px solid var(--main-color);
 }
 
-/* 연도 카드 공통 디자인 */
+/* 연도별 기록 카드 */
 .year_card {
   border-radius: 48px;
   text-align: center;
 }
 
-/* 2020년 카드 */
 .year_card_2020 {
   background-color: #FFF9E7;
   box-shadow: 0 9px 0 0 #E2B785;
 }
 
-/* 2022년 카드 */
 .year_card_2022 {
   background-color: #FFEAE5;
   box-shadow: 0 9px 0 0 #F48BA7;
 }
 
-/* 마스킹테이프 공통 디자인 */
+/* 공통 테이프 */
 .card_tape {
   width: 96px;
   height: 24px;
@@ -85,21 +81,19 @@
   transform: translateX(-50%) rotate(-6deg);
 }
 
-/* 노란색 테이프 */
 .yellow_tape {
   background-color: #FDF0C8;
   border-left: 4.5px dashed #F5C968;
   border-right: 4.5px dashed #F5C968;
 }
 
-/* 초록색 테이프 */
 .green_tape {
   background-color: #E2F4EC;
   border-left: 4.5px dashed #6ECFA3;
   border-right: 4.5px dashed #6ECFA3;
 }
 
-/* 나가노 카드 바깥 디자인 */
+/* 나가노 카드 */
 .nagano_card {
   background: linear-gradient(135deg,
       #FFF9E7 0%,
@@ -108,7 +102,6 @@
   border-radius: 66px;
 }
 
-/* 나가노 카드 테이프 */
 .nagano_tape {
   width: 144px;
   height: 42px;
@@ -116,18 +109,16 @@
   transform: translateX(-50%);
 }
 
-/* 나가노 카드 내부 디자인 */
 .nagano_inner {
   background-color: #FFFFFF;
   border-radius: 36px;
 }
 
-/* 프로필 구분선 */
+/* 작가 프로필 */
 .nagano_profile {
   border-bottom: 2px solid #FDE5C3;
 }
 
-/* 프로필 원형 */
 .profile_icon {
   width: 72px;
   height: 72px;
@@ -140,7 +131,6 @@
   align-items: center;
 }
 
-/* 초기 트윗 기록 배지 */
 .tweet_badge {
   background-color: #FFF9E7;
   border: 1px solid #FDE5C3;
@@ -150,7 +140,7 @@
   color: var(--brown);
 }
 
-/* 만화 배경 디자인 */
+/* 만화 이미지 배경 */
 .nagano_comic {
   background-color: #FAF6F0;
   border-radius: 24px;
@@ -160,24 +150,23 @@
 /* 작품 카드 공통 디자인 */
 .work_card {
   background-color: #FFFFFF;
-  border-radius: 24px;
+  border-radius: 66px;
 }
 
-/* 분홍색 테이프 */
+/* 작품 카드 테이프 */
 .pink_tape {
   background-color: var(--pink1);
   border-left: 4.5px dashed #F48BA7;
   border-right: 4.5px dashed #F48BA7;
 }
 
-/* 보라색 테이프 */
 .purple_tape {
   background-color: #EFE7F8;
   border-left: 4.5px dashed #B695E2;
   border-right: 4.5px dashed #B695E2;
 }
 
-/* 작품 카드 상단 배지 */
+/* 작품 카드 배지 */
 .work_badge {
   position: absolute;
   top: -18px;
@@ -188,14 +177,14 @@
   line-height: 24px;
 }
 
-/* 이미지 배경 공통 디자인 */
+/* 작품 카드 이미지 영역 */
 .work_image_box {
   border-radius: 18px;
   border-width: 1.84px;
   border-style: dashed;
 }
 
-/* 첫 번째 분홍색 카드 */
+/* 첫 번째 카드 */
 .pink_card {
   border: 6px solid var(--pink1);
   box-shadow: 0 9px 0 0 var(--shadow-color);
@@ -216,7 +205,7 @@
   border-top: 1.5px solid var(--pink1);
 }
 
-/* 두 번째 노란색 카드 */
+/* 두 번째 카드 */
 .yellow_card {
   border: 6px solid #FDE5C3;
   box-shadow: 0 9px 0 0 #E2B785;
@@ -237,7 +226,7 @@
   border-top: 1.5px solid #FDE5C3;
 }
 
-/* 세 번째 보라색 카드 */
+/* 세 번째 카드 */
 .purple_card {
   border: 6px solid #EFE7F8;
   box-shadow: 0 9px 0 0 #B695E2;
@@ -258,8 +247,44 @@
   border-top: 1.5px solid #EFE7F8;
 }
 
-/* 작품 카드 더 보기 */
+/* 더 보기 */
 .work_more {
   background-color: transparent;
   border: none;
+}
+
+/* 캐릭터 소개 버튼 */
+.character_button {
+  width: auto;
+  height: auto;
+  padding: 21px 48px;
+  line-height: 36px;
+  transition: 0.3s;
+}
+
+.character_buttons .timeline_button:hover {
+  background-color: var(--main-color);
+  color: #FFFFFF;
+  border-color: #FFFFFF;
+}
+
+/* 캐릭터 프로필 카드 */
+.character_profile {
+  background: linear-gradient(150deg,
+      #FFF9E7 0%,
+      #FFF1F4 50%,
+      #FFEAE5 100%);
+  border: 8px solid var(--main-color);
+  border-radius: 78px;
+}
+
+/* 프로필 배지 */
+.character_badge {
+  background-color: #FFFFFF;
+  border: 3px solid var(--pink1);
+  border-radius: 14998.5px;
+  font-family: "Jua", sans-serif;
+  font-size: 21px;
+  font-weight: 400;
+  color: var(--main-color);
 }

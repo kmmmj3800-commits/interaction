@@ -58,9 +58,9 @@ main {
   padding-top: 36px;
 }
 
-/* 포장마차 전체 */
+/* 메인 포장마차 */
 .hero {
-  width: calc(100% - 192px);
+  width: 100%;
   max-width: var(--container-width);
   height: 1828.25px;
   margin: 0 auto;
@@ -70,7 +70,6 @@ main {
   background-size: 100% 100%;
 }
 
-/* 포장마차 내부 */
 .hero_content {
   padding-top: 234px;
   text-align: center;
@@ -87,7 +86,7 @@ main {
   gap: 18px;
 }
 
-/* 소개 문구 배치 */
+/* 소개 문구 */
 .intro {
   margin-top: 30px;
   display: flex;
@@ -95,7 +94,7 @@ main {
   gap: 9px;
 }
 
-/* 메인 버튼 배치 */
+/* 메인 버튼 */
 .main_buttons {
   display: flex;
   justify-content: center;
@@ -104,7 +103,7 @@ main {
   margin-top: 48px;
 }
 
-/* 캐릭터 이미지 */
+/* 메인 캐릭터 이미지 */
 .main_character {
   width: 1327px;
   max-width: 100%;
@@ -112,9 +111,9 @@ main {
   margin: 180px auto 0;
 }
 
-/* 작가 소개 전체 영역 */
+/* 작가 나가노 소개 */
 .about {
-  width: calc(100% - 192px);
+  width: 100%;
   max-width: var(--container-width);
   margin: var(--section-padding) auto 0;
   display: flex;
@@ -130,7 +129,6 @@ main {
   gap: 42px;
 }
 
-/* 작가 소개 텍스트 */
 .about_text {
   display: flex;
   flex-direction: column;
@@ -141,13 +139,12 @@ main {
   padding: 12px 30px 30px 0;
 }
 
-/* 연도 카드 배치 */
+/* 연도별 기록 */
 .year_cards {
   display: flex;
   gap: 78px;
 }
 
-/* 연도 카드 내부 배치 */
 .year_card {
   width: 386px;
   height: 186px;
@@ -160,7 +157,7 @@ main {
   position: relative;
 }
 
-/* 작가 소개 버튼 배치 */
+/* 작가 소개 버튼 */
 .about_buttons {
   display: flex;
   align-items: center;
@@ -172,7 +169,7 @@ main {
   width: 828px;
 }
 
-/* 나가노 카드 배치 */
+/* 나가노 카드 */
 .nagano_card {
   width: 100%;
   height: 1107px;
@@ -181,7 +178,6 @@ main {
   transform: rotate(-1deg);
 }
 
-/* 나가노 카드 내부 */
 .nagano_inner {
   width: 100%;
   height: 100%;
@@ -191,7 +187,7 @@ main {
   gap: 30px;
 }
 
-/* 작가 프로필 배치 */
+/* 작가 프로필 */
 .nagano_profile {
   display: flex;
   align-items: center;
@@ -199,7 +195,6 @@ main {
   padding-bottom: 24px;
 }
 
-/* 프로필 사진과 이름 */
 .profile_left {
   display: flex;
   align-items: center;
@@ -212,7 +207,7 @@ main {
   gap: 9px;
 }
 
-/* 만화 배경 박스 */
+/* 만화 이미지 */
 .nagano_comic {
   width: 630px;
   max-width: 100%;
@@ -224,7 +219,6 @@ main {
   align-items: center;
 }
 
-/* 만화 이미지 */
 .comic_image {
   width: 603px;
   height: 652px;
@@ -233,12 +227,11 @@ main {
   transform: rotate(1deg);
 }
 
-/* 만화 출처 배치 */
 .nagano_caption {
   padding: 24px 0;
 }
 
-/* 이전 작품과 세계관 전체 영역 */
+/* 작가의 이전 작품과 세계관 */
 .works {
   width: 100%;
   margin-top: var(--section-padding);
@@ -248,7 +241,7 @@ main {
   border-bottom: 6px solid #FDE5C3;
 }
 
-/* 섹션 제목과 소개 문구 */
+/* 섹션 제목 */
 .works_header {
   text-align: center;
   padding-top: 6px;
@@ -258,7 +251,7 @@ main {
   gap: var(--title-gap);
 }
 
-/* 작품 카드 전체 배치 */
+/* 작품 카드 */
 .works_cards {
   width: 100%;
   max-width: var(--container-width);
@@ -268,7 +261,6 @@ main {
   gap: var(--card-gap);
 }
 
-/* 작품 카드 내부 배치 */
 .work_card {
   width: 544px;
   min-height: 693.5px;
@@ -279,7 +271,7 @@ main {
   position: relative;
 }
 
-/* 이미지 배경 박스 */
+/* 카드 이미지 영역 */
 .work_image_box {
   width: 436px;
   height: 300px;
@@ -289,7 +281,7 @@ main {
   overflow: visible;
 }
 
-/* 곰 캐릭터 이미지 */
+/* 첫 번째 카드 이미지 */
 .bear_image {
   width: 300px;
   height: auto;
@@ -299,7 +291,7 @@ main {
   transform: translateX(-50%);
 }
 
-/* 치이카와 친구들 이미지 */
+/* 두 번째 카드 이미지 */
 .friends_image {
   width: 365px;
   height: auto;
@@ -309,7 +301,7 @@ main {
   transform: translateX(-50%);
 }
 
-/* SNS 연재 만화 이미지 */
+/* 세 번째 카드 이미지 */
 .sns_comic_image {
   width: 270px;
   height: auto;
@@ -319,7 +311,7 @@ main {
   transform: translateX(-50%);
 }
 
-/* 카드 제목과 내용 */
+/* 카드 제목과 설명 */
 .work_text {
   width: 436px;
   margin: 24px auto 0;
@@ -329,9 +321,86 @@ main {
   padding-bottom: 30px;
 }
 
-/* 카드 하단 구분선과 더 보기 */
+/* 더 보기 */
 .work_bottom {
   width: 436px;
   margin: auto auto 0;
   padding-top: 18px;
+}
+
+/* 서로 다른 매력의 주인공들 */
+.character {
+  width: 100%;
+  padding: var(--section-padding) var(--page-margin);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 60px;
+}
+
+/* 섹션 제목 */
+.character_header {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--title-gap);
+}
+
+/* 캐릭터 선택 버튼 */
+.character_buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 77px;
+}
+
+/* 캐릭터 프로필 카드 */
+.character_profile {
+  width: 1347px;
+  padding: 96px 84px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 48px;
+}
+
+/* 캐릭터 이미지 */
+.character_image {
+  width: 270px;
+  height: auto;
+  flex-shrink: 0;
+}
+
+/* 오른쪽 콘텐츠 */
+.character_info {
+  width: 630px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+/* 프로필 배지 */
+.character_badge {
+  width: 315px;
+  height: 54px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* 캐릭터 제목과 설명 */
+.character_text {
+  margin-top: 36px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--title-gap);
+}
+
+/* 캐릭터 소개 버튼 */
+.character_more {
+  margin-top: 30px;
+  display: flex;
+  align-items: center;
+  gap: 24px;
 }
