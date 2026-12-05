@@ -335,3 +335,128 @@
 .purple_tag {
   color: #7953A8;
 }
+
+/* 타임라인 섹션 배경 */
+.timeline {
+  background: linear-gradient(180deg,
+      #FAF6F0 0%,
+      #FFF9E7 50%,
+      #FAF6F0 100%);
+  border-top: 15px solid #FDE5C3;
+}
+
+/* 타임라인 버튼 */
+.timeline_buttons a {
+  display: block;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.timeline_buttons .timeline_button:hover {
+  background-color: var(--main-color);
+  color: #FFFFFF;
+  border-color: #FFFFFF;
+}
+
+/* 중앙선 */
+.timeline_line {
+  background-color: #FDE5C3;
+  border-radius: 14998.5px;
+  box-shadow: 0 3px 6px rgba(226, 183, 133, 0.15);
+}
+
+/* 중앙 점선 */
+.timeline_line_dash {
+  border-top: 3px dashed #F5C968;
+  opacity: 0.8;
+}
+
+/* 타임라인 카드 */
+.timeline_card {
+  background-color: #FFFFFF;
+  border-radius: 42px;
+  box-shadow:
+    0 6px 12px rgba(141, 91, 76, 0.06),
+    0 18px 30px rgba(141, 91, 76, 0.08);
+}
+
+/* 타임라인 카드 테이프 */
+.timeline_card .card_tape {
+  width: 96px;
+  height: 24px;
+  top: -12px;
+  transform: translateX(-50%);
+}
+
+/* 타임라인 연도 배지 */
+.timeline_year {
+  border-radius: 14998.5px;
+}
+
+/* 핑크 연도 배지 */
+.timeline_year_pink {
+  background-color: #FFEAE5;
+  color: var(--main-color);
+}
+
+/* 노란색 연도 배지 */
+.timeline_year_yellow {
+  background-color: #FDF0C8;
+  border: 1px solid #F5C968;
+  color: var(--brown);
+}
+
+/* 보라색 연도 배지 */
+.timeline_year_purple {
+  background-color: #EFE7F8;
+  color: #7953A8;
+}
+
+/* 파란색 연도 배지 */
+.timeline_year_blue {
+  background-color: #E4F1FB;
+  color: #497794;
+}
+
+/* 바깥쪽 원형 표시점 */
+.timeline_dot {
+  background-color: #FFFFFF;
+  border: 6px solid var(--shadow-color);
+  border-radius: 50%;
+  box-shadow: 0 3px 6px rgba(141, 91, 76, 0.08);
+}
+
+/* 안쪽 핫핑크 원 */
+.timeline_dot span {
+  background-color: var(--main-color);
+  border-radius: 50%;
+}
+
+/* 연결선 */
+.timeline_connector {
+  border-left: 3px dashed var(--pink1);
+}
+
+/* 타임라인 작은 문구 */
+.timeline_label {
+  padding: 6px 18px;
+  background-color: #FFFFFF;
+  border: 1px solid #FDE5C3;
+  border-radius: 14998.5px;
+  box-shadow: 0 3px 6px rgba(141, 91, 76, 0.05);
+}
+
+/* 애니메이션 섹션 배경 */
+.anime {
+  background-color: #252848;
+  background-image: url("../image/anime_bg.png");
+  background-repeat: no-repeat;
+  background-position: center top;
+  background-size: auto 100%;
+}
+
+/* 애니메이션 소개 카드 */
+.anime_card {
+  background-color: #FAF6F0;
+  border-radius: 36px;
+}

@@ -507,3 +507,278 @@ main {
   margin-top: auto;
   padding-top: 0;
 }
+
+/* 작은 발자국이 남긴 긴 여정 */
+.timeline {
+  width: 100%;
+  padding: 168px 0;
+}
+
+/* 타임라인 콘텐츠 */
+.timeline_content {
+  width: 100%;
+  max-width: 1920px;
+  margin: 0 auto;
+  padding: 0 var(--page-margin);
+  display: flex;
+  flex-direction: column;
+  gap: var(--content-gap);
+}
+
+/* 섹션 제목과 버튼 */
+.timeline_header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 48px;
+}
+
+.timeline_heading {
+  display: flex;
+  flex-direction: column;
+  gap: var(--title-gap);
+}
+
+.timeline_buttons {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex-shrink: 0;
+}
+
+/* 연도별 타임라인 */
+.timeline_cards {
+  width: 100%;
+  height: 1165px;
+  padding: 0 24px;
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+}
+
+/* 중앙선 */
+.timeline_line {
+  width: 100%;
+  height: 15px;
+  position: absolute;
+  top: 524px;
+  left: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* 중앙 점선 */
+.timeline_line_dash {
+  width: 1680px;
+  height: 3px;
+}
+
+/* 개별 기록 */
+.timeline_item {
+  width: 292.8px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+/* 타임라인 카드 */
+.timeline_card {
+  width: 100%;
+  padding: 30px;
+  position: absolute;
+  left: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+/* 위쪽 카드 */
+.timeline_up .timeline_card {
+  bottom: 701px;
+}
+
+/* 아래쪽 카드 */
+.timeline_down .timeline_card {
+  top: 560px;
+}
+
+/* 카드 이미지 */
+.timeline_image {
+  width: 232.8px;
+  height: 175px;
+  object-fit: contain;
+  margin-bottom: 21px;
+}
+
+/* 카드 제목과 설명 */
+.timeline_card_text {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* 연도와 소제목 */
+.timeline_card_head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* 연도 배지 */
+.timeline_year {
+  width: 76px;
+  height: 33px;
+  flex-shrink: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* 원형 표시점과 연결선 */
+.timeline_marker {
+  width: 60px;
+  height: 102px;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* 위쪽 표시점 */
+.timeline_down .timeline_marker {
+  top: 446px;
+}
+
+/* 아래쪽 표시점 */
+.timeline_up .timeline_marker {
+  top: 515px;
+  flex-direction: column-reverse;
+}
+
+/* 바깥쪽 원 */
+.timeline_dot {
+  width: 60px;
+  height: 60px;
+  flex-shrink: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* 안쪽 원 */
+.timeline_dot span {
+  width: 21px;
+  height: 21px;
+}
+
+/* 연결선 */
+.timeline_connector {
+  width: 3px;
+  height: 42px;
+  flex-shrink: 0;
+}
+
+/* 타임라인 작은 문구 */
+.timeline_label {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+}
+
+/* 위쪽 작은 문구 */
+.timeline_down .timeline_label {
+  bottom: 767px;
+}
+
+/* 아래쪽 작은 문구 */
+.timeline_up .timeline_label {
+  top: 665px;
+}
+
+/* 움직이기 시작한 치이카와 */
+.anime {
+  width: 100%;
+  padding: var(--section-padding) var(--page-margin);
+}
+
+/* 애니메이션 콘텐츠 */
+.anime_content {
+  width: 100%;
+  max-width: 1080px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0;
+}
+
+/* 섹션 제목 */
+.anime_header {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 18px;
+}
+
+/* 애니메이션 이미지 */
+.anime_image {
+  width: 1080px;
+  height: 563px;
+  object-fit: contain;
+  margin: 18px 0 0;
+}
+
+/* 애니메이션 소개 카드 */
+.anime_cards {
+  width: 100%;
+  max-width: 864px;
+  margin: 42px auto 0;
+  padding: 0;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  gap: 43px;
+}
+
+/* 카드 내부 */
+.anime_card {
+  flex: 1;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+/* 애니메이션 소개 버튼 */
+.anime_buttons {
+  margin-top: 36px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+}
+
+.anime_content {
+  gap: 0;
+}
+
+.anime_image {
+  display: block;
+  width: 1080px;
+  height: auto;
+  margin: 18px auto 0;
+}
+
+.anime_cards {
+  margin: -30px auto 0;
+  padding: 0;
+  gap: 43px;
+}
+
+.anime_buttons {
+  margin: 36px auto 0;
+}
