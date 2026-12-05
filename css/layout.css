@@ -109,3 +109,129 @@ main {
   height: auto;
   margin: 180px auto 0;
 }
+
+/* 작가 소개 전체 영역 */
+.about {
+  width: 100%;
+  max-width: 1728px;
+  margin: 168px auto 0;
+  display: flex;
+  align-items: center;
+  gap: 72px;
+}
+
+/* 왼쪽 콘텐츠 */
+.about_left {
+  width: 828px;
+  display: flex;
+  flex-direction: column;
+  gap: 42px;
+}
+
+/* 작가 소개 텍스트 */
+.about_text {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.about_desc {
+  padding: 12px 30px 30px 0;
+}
+
+/* 연도 카드 배치 */
+.year_cards {
+  display: flex;
+  gap: 78px;
+}
+
+/* 연도 카드 내부 배치 */
+.year_card {
+  width: 386px;
+  height: 186px;
+  padding: 36px 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  position: relative;
+}
+
+/* 작가 소개 버튼 배치 */
+.about_buttons {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+/* 오른쪽 콘텐츠 */
+.about_right {
+  width: 828px;
+}
+
+/* 나가노 카드 배치 */
+.nagano_card {
+  width: 100%;
+  height: 1107px;
+  padding: 42px;
+  position: relative;
+  transform: rotate(-1deg);
+}
+
+/* 나가노 카드 내부 */
+.nagano_inner {
+  width: 100%;
+  height: 100%;
+  padding: 36px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+/* 작가 프로필 배치 */
+.nagano_profile {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 24px;
+}
+
+/* 프로필 사진과 이름 */
+.profile_left {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.profile_text {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+/* 만화 배경 박스 */
+.nagano_comic {
+  width: 630px;
+  max-width: 100%;
+  height: 787.5px;
+  margin: 0 auto;
+  padding-top: 36px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* 만화 이미지 */
+.comic_image {
+  width: 603px;
+  height: 652px;
+  max-width: 100%;
+  object-fit: contain;
+  transform: rotate(-1deg);
+}
+
+/* 만화 출처 배치 */
+.nagano_caption {
+  padding: 24px 0;
+}

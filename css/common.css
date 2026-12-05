@@ -1,68 +1,150 @@
-  :root {
-    --pink1: #FEDFE7;
-    --main-color: #F25278;
-    --shadow-color: #F48BA7;
-    --brown: #8D5B4C;
-    --text-color: #4A3328;
-  }
+:root {
+  --pink1: #FEDFE7;
+  --main-color: #F25278;
+  --shadow-color: #F48BA7;
+  --brown: #8D5B4C;
+  --text-color: #4A3328;
+}
 
-  body {
-    font-family: "Jua", sans-serif;
-    font-size: 21px;
-    font-weight: 400;
-    color: var(--text-color);
-    background-color: #FFFFFF;
-  }
+body {
+  font-family: "Jua", sans-serif;
+  font-size: 21px;
+  font-weight: 400;
+  color: var(--text-color);
+  background-color: #FFFFFF;
+}
 
-  a {
-    text-decoration: none;
-    color: inherit;
-  }
+a {
+  text-decoration: none;
+  color: inherit;
+}
 
-  img {
-    display: block;
-    max-width: 100%;
-  }
+img {
+  display: block;
+  max-width: 100%;
+}
 
-  button {
-    font-family: inherit;
-    font-size: inherit;
-    cursor: pointer;
-  }
+button {
+  font-family: inherit;
+  font-size: inherit;
+  cursor: pointer;
+}
 
-  /* 메인 제목 */
-  .main_title {
-    font-family: "Jua", sans-serif;
-    font-size: 108px;
-    font-weight: 400;
-    line-height: 108px;
-    color: var(--text-color);
-  }
+/* 메인 제목 */
+.main_title {
+  font-family: "Jua", sans-serif;
+  font-size: 108px;
+  font-weight: 400;
+  line-height: 108px;
+  color: var(--text-color);
+}
 
-  /* 영어 소제목 */
-  .main_subtitle {
-    font-family: "Fredoka", sans-serif;
-    font-size: 36px;
-    font-weight: 700;
-    line-height: 48px;
-    letter-spacing: 1.8px;
-    color: var(--main-color);
-  }
+/* 영어 소제목 */
+.main_subtitle {
+  font-family: "Fredoka", sans-serif;
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 48px;
+  letter-spacing: 1.8px;
+  color: var(--main-color);
+}
 
-  /* 소개 문구 */
-  .intro {
-    font-family: "Noto Sans KR", sans-serif;
-    color: var(--brown);
-  }
+/* 소개 문구 */
+.intro {
+  font-family: "Noto Sans KR", sans-serif;
+  color: var(--brown);
+}
 
-  .intro_text {
-    font-size: 24px;
-    font-weight: 500;
-    line-height: 36px;
-  }
+.intro_text {
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 36px;
+}
 
-  .intro_desc {
-    font-size: 21px;
-    font-weight: 400;
-    line-height: 30px;
-  }
+.intro_desc {
+  font-size: 21px;
+  font-weight: 400;
+  line-height: 30px;
+}
+
+/* 작가 소개 제목 */
+.about_title {
+  font-family: "Jua", sans-serif;
+  font-size: 72px;
+  font-weight: 400;
+  line-height: 72px;
+  color: #633B48;
+}
+
+/* 작가 소개 문구 */
+.about_desc {
+  font-family: "Noto Sans KR", sans-serif;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 36px;
+  color: var(--brown);
+}
+
+/* 연도 숫자 */
+.year_number {
+  font-family: "Fredoka", sans-serif;
+  font-size: 72px;
+  font-weight: 500;
+  line-height: 72px;
+  letter-spacing: -1.8px;
+  color: #633B48;
+}
+
+/* 연도 설명 */
+.year_label {
+  font-family: "Jua", sans-serif;
+  font-size: 21px;
+  font-weight: 400;
+  line-height: 30px;
+  color: #633B48;
+}
+
+/* 타임라인 보기 */
+.timeline_link {
+  font-family: "Jua", sans-serif;
+  font-size: 21px;
+  font-weight: 400;
+  line-height: 30px;
+  color: #633B48;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+/* 작가 이름 */
+.profile_name {
+  font-family: "Noto Sans KR", sans-serif;
+  font-size: 21px;
+  font-weight: 700;
+  line-height: 30px;
+  color: #633B48;
+}
+
+/* 작가 계정명 */
+.profile_id {
+  font-family: "Fredoka", sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  color: var(--brown);
+}
+
+/* 이름 옆 체크 표시 */
+.profile_check {
+  font-size: 16px;
+  color: var(--main-color);
+}
+
+/* 만화 */
+.nagano_caption {
+  font-family: "Noto Sans KR", sans-serif;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 24px;
+  color: var(--brown);
+  text-align: center;
+}

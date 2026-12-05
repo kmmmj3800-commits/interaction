@@ -56,3 +56,103 @@
   color: var(--main-color);
   border: 3px solid var(--main-color);
 }
+
+/* 연도 카드 공통 디자인 */
+.year_card {
+  border-radius: 48px;
+  text-align: center;
+}
+
+/* 2020년 카드 */
+.year_card_2020 {
+  background-color: #FFF9E7;
+  box-shadow: 0 9px 0 0 #E2B785;
+}
+
+/* 2022년 카드 */
+.year_card_2022 {
+  background-color: #FFEAE5;
+  box-shadow: 0 9px 0 0 #F48BA7;
+}
+
+/* 마스킹테이프 공통 디자인 */
+.card_tape {
+  width: 96px;
+  height: 24px;
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  transform: translateX(-50%) rotate(-6deg);
+}
+
+/* 노란색 테이프 */
+.yellow_tape {
+  background-color: #FDF0C8;
+  border-left: 4.5px dashed #F5C968;
+  border-right: 4.5px dashed #F5C968;
+}
+
+/* 초록색 테이프 */
+.green_tape {
+  background-color: #E2F4EC;
+  border-left: 4.5px dashed #6ECFA3;
+  border-right: 4.5px dashed #6ECFA3;
+}
+
+/* 나가노 카드 바깥 디자인 */
+.nagano_card {
+  background: linear-gradient(135deg,
+      #FFF9E7 0%,
+      #FEDFE7 100%);
+  border: 6px solid #FDE5C3;
+  border-radius: 66px;
+}
+
+/* 나가노 카드 테이프 */
+.nagano_tape {
+  width: 144px;
+  height: 42px;
+  top: -21px;
+  transform: translateX(-50%);
+}
+
+/* 나가노 카드 내부 디자인 */
+.nagano_inner {
+  background-color: #FFFFFF;
+  border-radius: 36px;
+}
+
+/* 프로필 구분선 */
+.nagano_profile {
+  border-bottom: 2px solid #FDE5C3;
+}
+
+/* 프로필 원형 */
+.profile_icon {
+  width: 72px;
+  height: 72px;
+  background-color: #FFEAE5;
+  color: var(--main-color);
+  font-size: 30px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* 초기 트윗 기록 배지 */
+.tweet_badge {
+  background-color: #FFF9E7;
+  border: 1px solid #FDE5C3;
+  border-radius: 999px;
+  padding: 9px 18px;
+  font-size: 18px;
+  color: var(--brown);
+}
+
+/* 만화 배경 디자인 */
+.nagano_comic {
+  background-color: #FAF6F0;
+  border-radius: 24px;
+  box-shadow: inset 0 3px 9px rgba(141, 91, 76, 0.08);
+}
