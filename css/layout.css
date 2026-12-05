@@ -142,7 +142,7 @@ main {
 /* 연도별 기록 */
 .year_cards {
   display: flex;
-  gap: 78px;
+  gap: 56px;
 }
 
 .year_card {
@@ -167,15 +167,17 @@ main {
 /* 오른쪽 콘텐츠 */
 .about_right {
   width: 828px;
+  display: flex;
+  justify-content: center;
 }
 
 /* 나가노 카드 */
 .nagano_card {
-  width: 100%;
+  width: 804px;
   height: 1107px;
   padding: 42px;
   position: relative;
-  transform: rotate(-1deg);
+  transform: rotate(2deg);
 }
 
 .nagano_inner {
@@ -184,11 +186,13 @@ main {
   padding: 36px;
   display: flex;
   flex-direction: column;
+  align-items: center;
   gap: 30px;
 }
 
 /* 작가 프로필 */
 .nagano_profile {
+  width: 100%;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -213,22 +217,22 @@ main {
   max-width: 100%;
   height: 787.5px;
   margin: 0 auto;
-  padding-top: 36px;
+  padding: 36px 18px 24px;
   display: flex;
   flex-direction: column;
   align-items: center;
+  justify-content: center;
+  gap: 24px;
 }
 
 .comic_image {
-  width: 603px;
+  width: 100%;
   height: 652px;
-  max-width: 100%;
   object-fit: contain;
-  transform: rotate(1deg);
 }
 
 .nagano_caption {
-  padding: 24px 0;
+  padding: 0;
 }
 
 /* 작가의 이전 작품과 세계관 */
@@ -263,7 +267,7 @@ main {
 
 .work_card {
   width: 544px;
-  min-height: 693.5px;
+  height: 693.5px;
   flex-shrink: 0;
   padding: 84px 48px 42px;
   display: flex;
@@ -278,37 +282,34 @@ main {
   flex-shrink: 0;
   margin: 0 auto;
   position: relative;
-  overflow: visible;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 /* 첫 번째 카드 이미지 */
 .bear_image {
-  width: 300px;
-  height: auto;
-  position: absolute;
-  bottom: 30px;
-  left: 60%;
-  transform: translateX(-50%);
+  width: 320px;
+  height: 280px;
+  object-fit: contain;
 }
 
 /* 두 번째 카드 이미지 */
 .friends_image {
-  width: 365px;
-  height: auto;
+  width: 390px;
+  height: 330px;
+  object-fit: contain;
   position: absolute;
-  bottom: 18px;
+  bottom: 6px;
   left: 50%;
   transform: translateX(-50%);
 }
 
 /* 세 번째 카드 이미지 */
 .sns_comic_image {
-  width: 270px;
-  height: auto;
-  position: absolute;
-  bottom: 12px;
-  left: 50%;
-  transform: translateX(-50%);
+  width: 280px;
+  height: 288px;
+  object-fit: contain;
 }
 
 /* 카드 제목과 설명 */
@@ -318,7 +319,6 @@ main {
   display: flex;
   flex-direction: column;
   gap: 12px;
-  padding-bottom: 30px;
 }
 
 /* 더 보기 */
@@ -358,6 +358,7 @@ main {
 /* 캐릭터 프로필 카드 */
 .character_profile {
   width: 1347px;
+  height: 566px;
   padding: 96px 84px;
   display: flex;
   justify-content: center;
@@ -367,8 +368,9 @@ main {
 
 /* 캐릭터 이미지 */
 .character_image {
-  width: 270px;
-  height: auto;
+  width: 300px;
+  height: 330px;
+  object-fit: contain;
   flex-shrink: 0;
 }
 
@@ -403,4 +405,105 @@ main {
   display: flex;
   align-items: center;
   gap: 24px;
+}
+
+/* 귀여운 세계 속 현실적인 일상 */
+.life {
+  width: 100%;
+}
+
+/* 상단 그라데이션 */
+.life_gradient {
+  width: 100%;
+  height: 21px;
+}
+
+/* 일상 콘텐츠 */
+.life_content {
+  padding: 84px var(--page-margin) var(--section-padding);
+}
+
+/* 섹션 제목 */
+.life_header {
+  width: 100%;
+  max-width: 1152px;
+  margin: 0 auto;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+}
+
+/* 일상 카드 */
+.life_cards {
+  width: 100%;
+  max-width: var(--container-width);
+  margin: 84px auto 0;
+  display: flex;
+  justify-content: center;
+  gap: var(--card-gap);
+}
+
+.life_card {
+  width: 544px;
+  height: 670px;
+  padding: 54px 42px 48px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 18px;
+}
+
+/* 카드 이미지 영역 */
+.life_image_box {
+  width: 407px;
+  height: 251px;
+  margin: 24px auto 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  flex-shrink: 0;
+}
+
+/* 첫 번째 카드 이미지 */
+.battle_image {
+  width: 390px;
+  height: 320px;
+  object-fit: contain;
+  position: absolute;
+  bottom: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* 두 번째 카드 이미지 */
+.labor_image {
+  width: 330px;
+  height: 270px;
+  object-fit: contain;
+  position: absolute;
+  bottom: 6px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* 세 번째 카드 이미지 */
+.exam_image {
+  width: 320px;
+  height: 210px;
+  object-fit: contain;
+}
+
+/* 카드 설명 */
+.life_card .work_desc {
+  width: 407px;
+  margin: 12px auto 0;
+}
+
+/* 카드 해시태그 */
+.life_tag {
+  margin-top: auto;
+  padding-top: 0;
 }

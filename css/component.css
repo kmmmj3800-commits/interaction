@@ -36,10 +36,12 @@
 /* 공통 버튼 */
 .detail_button,
 .timeline_button {
-  width: 197px;
-  height: 80px;
+  width: auto;
+  height: auto;
+  padding: 21px 48px;
   font-size: 24px;
-  border-radius: 999px;
+  line-height: 36px;
+  border-radius: 14998.5px;
   box-shadow: 0 9px 0 0 var(--main-color);
 }
 
@@ -73,12 +75,12 @@
 
 /* 공통 테이프 */
 .card_tape {
-  width: 96px;
-  height: 24px;
+  width: 120px;
+  height: 36px;
   position: absolute;
-  top: -12px;
+  top: -18px;
   left: 50%;
-  transform: translateX(-50%) rotate(-6deg);
+  transform: translateX(-50%);
 }
 
 .yellow_tape {
@@ -91,6 +93,14 @@
   background-color: #E2F4EC;
   border-left: 4.5px dashed #6ECFA3;
   border-right: 4.5px dashed #6ECFA3;
+}
+
+/* 연도별 기록 테이프 */
+.year_card .card_tape {
+  width: 96px;
+  height: 24px;
+  top: -12px;
+  transform: translateX(-50%) rotate(-2deg);
 }
 
 /* 나가노 카드 */
@@ -164,6 +174,13 @@
   background-color: #EFE7F8;
   border-left: 4.5px dashed #B695E2;
   border-right: 4.5px dashed #B695E2;
+}
+
+.work_tape {
+  width: 120px;
+  height: 36px;
+  top: -18px;
+  transform: translateX(-50%);
 }
 
 /* 작품 카드 배지 */
@@ -287,4 +304,34 @@
   font-size: 21px;
   font-weight: 400;
   color: var(--main-color);
+}
+
+/* 일상 섹션 상단 그라데이션 */
+.life_gradient {
+  background: linear-gradient(90deg,
+      #FEDFE7 0%,
+      #FFF9E7 50%,
+      #FEDFE7 100%);
+}
+
+/* 일상 카드 이미지 영역 */
+.life_image_box {
+  background: linear-gradient(180deg,
+      #FFF9E7 0%,
+      rgba(255, 234, 229, 0.4) 100%);
+  border: 1.84px dashed var(--shadow-color);
+  border-radius: 14.72px;
+}
+
+/* 카드 해시태그 */
+.pink_tag {
+  color: var(--main-color);
+}
+
+.yellow_tag {
+  color: var(--brown);
+}
+
+.purple_tag {
+  color: #7953A8;
 }
