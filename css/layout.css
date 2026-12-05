@@ -1,0 +1,49 @@
+/* 01 상단 바 */
+.top_bar {
+  height: 63px;
+  background-color: var(--pink1);
+  color: var(--brown);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* 02 메뉴바 */
+.header {
+  height: 120px;
+  padding: 0 80px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 50px;
+  color: var(--main-color);
+}
+
+.menu ul {
+  display: flex;
+  gap: 30px;
+}
+
+.header_right {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.search {
+  font-size: 32px;
+}
+
+/* 03 그라데이션 */
+.header_gradient {
+  height: 18px;
+  background: linear-gradient(
+    90deg,
+    #FEDFE7 0%,
+    #FFF9E7 50%,
+    #E4F1FB 100%
+  );
+}

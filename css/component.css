@@ -1,0 +1,10 @@
+/* 메뉴 버튼 */
+.menu_button {
+  width: 111px;
+  height: 66px;
+  background-color: var(--main-color);
+  border: 3px solid #fff;
+  border-radius: 14998.5px;
+  box-shadow: 0 9px 0 0 var(--shadow-color);
+  color: #fff;
+}

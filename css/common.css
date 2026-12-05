@@ -1,0 +1,33 @@
+/* 01 컬러 스타일 */
+:root {
+  --pink1: #FEDFE7;
+  --main-color: #F25278;
+  --shadow-color: #F48BA7;
+  --brown: #8D5B4C;
+  --text-color: #4A3328;
+}
+
+/* 02 기본 태그 */
+body {
+  font-family: "Jua", sans-serif;
+  font-size: 21px;
+  font-weight: 400;
+  color: var(--text-color);
+  background-color: #fff;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+button {
+  font-family: inherit;
+  font-size: inherit;
+  cursor: pointer;
+}
