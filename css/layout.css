@@ -1,4 +1,4 @@
-/* 01 상단 바 */
+/* 상단 바 */
 .top_bar {
   height: 63px;
   background-color: var(--pink1);
@@ -8,7 +8,7 @@
   align-items: center;
 }
 
-/* 02 메뉴바 */
+/* 메뉴바 */
 .header {
   height: 120px;
   padding: 0 80px;
@@ -27,6 +27,10 @@
   gap: 30px;
 }
 
+.menu li {
+  padding: 12px 24px;
+}
+
 .header_right {
   display: flex;
   align-items: center;
@@ -37,13 +41,71 @@
   font-size: 32px;
 }
 
-/* 03 그라데이션 */
+/* 그라데이션 */
 .header_gradient {
   height: 18px;
-  background: linear-gradient(
-    90deg,
-    #FEDFE7 0%,
-    #FFF9E7 50%,
-    #E4F1FB 100%
-  );
+  background: linear-gradient(90deg,
+      #FEDFE7 0%,
+      #FFF9E7 50%,
+      #E4F1FB 100%);
+}
+
+/* 메인 영역 */
+main {
+  background-color: #FEFBF3;
+  padding-top: 36px;
+}
+
+/* 포장마차 전체 */
+.hero {
+  width: 100%;
+  max-width: 1757px;
+  height: 1828.25px;
+  margin: 0 auto;
+  background-image: url("../image/awning.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 100% 100%;
+}
+
+/* 포장마차 내부 */
+.hero_content {
+  padding-top: 234px;
+  text-align: center;
+}
+
+/* 메인 텍스트 */
+.main_text {
+  width: 100%;
+  max-width: 1326.17px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+}
+
+/* 소개 문구 배치 */
+.intro {
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+/* 메인 버튼 배치 */
+.main_buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 58px;
+  margin-top: 48px;
+}
+
+/* 캐릭터 이미지 */
+.main_character {
+  width: 1254px;
+  max-width: 100%;
+  height: auto;
+  margin: 180px auto 0;
 }

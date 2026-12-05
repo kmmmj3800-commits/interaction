@@ -3,8 +3,56 @@
   width: 111px;
   height: 66px;
   background-color: var(--main-color);
-  border: 3px solid #fff;
+  border: 3px solid #FFFFFF;
   border-radius: 14998.5px;
   box-shadow: 0 9px 0 0 var(--shadow-color);
-  color: #fff;
+  color: #FFFFFF;
+}
+
+/* Welcome 배지 */
+.welcome {
+  width: 517px;
+  height: 60px;
+  background-color: #FFF9E7;
+  border: 3px solid #F5C968;
+  border-radius: 999px;
+  box-shadow: 0 9px 0 0 #FCE0BC;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  color: var(--brown);
+  font-size: 21px;
+}
+
+.welcome span {
+  background-color: var(--pink1);
+  color: var(--main-color);
+  font-size: 18px;
+  border-radius: 999px;
+  padding: 3px 12px;
+}
+
+/* 메인 버튼 공통 디자인 */
+.detail_button,
+.timeline_button {
+  width: 197px;
+  height: 80px;
+  font-size: 24px;
+  border-radius: 999px;
+  box-shadow: 0 9px 0 0 var(--main-color);
+}
+
+/* 상세보기 버튼 */
+.detail_button {
+  background-color: var(--main-color);
+  color: #FFFFFF;
+  border: 3px solid #FFFFFF;
+}
+
+/* 타임라인 버튼 */
+.timeline_button {
+  background-color: #FFFFFF;
+  color: var(--main-color);
+  border: 3px solid var(--main-color);
 }
