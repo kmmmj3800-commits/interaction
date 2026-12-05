@@ -266,3 +266,30 @@ button {
 .movie .timeline_link {
   color: #FFFFFF;
 }
+
+/* 푸터 로고 */
+.footer_logo {
+  font-size: 45px;
+  font-weight: 400;
+  line-height: 54px;
+  color: var(--main-color);
+}
+
+/* 푸터 저작권 */
+.footer_copy {
+  font-family: "Noto Sans KR", sans-serif;
+  font-size: 21px;
+  font-weight: 500;
+  line-height: 30px;
+  color: #9B7864;
+}
+
+/* 푸터 메뉴 */
+.footer_nav a {
+  font-family: "Jua", sans-serif;
+  font-size: 21px;
+  font-weight: 400;
+  line-height: 30px;
+  color: var(--text-color);
+  text-decoration: none;
+}
