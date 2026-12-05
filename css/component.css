@@ -460,3 +460,24 @@
   background-color: #FAF6F0;
   border-radius: 36px;
 }
+
+/* 영화 섹션 배경 */
+.movie {
+  background-color: #252848;
+}
+
+/* 필름 띠 배경 */
+.movie_film {
+  background-color: #10171B;
+}
+
+/* 필름 띠 구멍 */
+.movie_film span {
+  background-color: #FAF6F0;
+  border-radius: 6px;
+}
+
+/* 영화 포스터 */
+.movie_image {
+  border-radius: 48px;
+}

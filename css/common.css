@@ -195,6 +195,7 @@ button {
   font-weight: 700;
   line-height: 27px;
 }
+
 /* 타임라인 연도 */
 .timeline_year {
   font-family: "Fredoka", sans-serif;
@@ -252,5 +253,16 @@ button {
 
 /* 애니메이션 텍스트 버튼 */
 .anime .timeline_link {
+  color: #FFFFFF;
+}
+
+/* 영화 섹션 제목과 설명 */
+.movie .about_title,
+.movie .works_desc {
+  color: #FFFFFF;
+}
+
+/* 영화 섹션 텍스트 버튼 */
+.movie .timeline_link {
   color: #FFFFFF;
 }
