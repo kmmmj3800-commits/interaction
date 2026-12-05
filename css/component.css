@@ -156,3 +156,110 @@
   border-radius: 24px;
   box-shadow: inset 0 3px 9px rgba(141, 91, 76, 0.08);
 }
+
+/* 작품 카드 공통 디자인 */
+.work_card {
+  background-color: #FFFFFF;
+  border-radius: 24px;
+}
+
+/* 분홍색 테이프 */
+.pink_tape {
+  background-color: var(--pink1);
+  border-left: 4.5px dashed #F48BA7;
+  border-right: 4.5px dashed #F48BA7;
+}
+
+/* 보라색 테이프 */
+.purple_tape {
+  background-color: #EFE7F8;
+  border-left: 4.5px dashed #B695E2;
+  border-right: 4.5px dashed #B695E2;
+}
+
+/* 작품 카드 상단 배지 */
+.work_badge {
+  position: absolute;
+  top: -18px;
+  right: 48px;
+  padding: 6px 18px;
+  border-radius: 999px;
+  font-size: 18px;
+  line-height: 24px;
+}
+
+/* 이미지 배경 공통 디자인 */
+.work_image_box {
+  border-radius: 18px;
+  border-width: 1.84px;
+  border-style: dashed;
+}
+
+/* 첫 번째 분홍색 카드 */
+.pink_card {
+  border: 6px solid var(--pink1);
+  box-shadow: 0 9px 0 0 var(--shadow-color);
+}
+
+.pink_card .work_image_box {
+  background-color: #FFEAE5;
+  border-color: #F48BA7;
+}
+
+.pink_card .work_badge {
+  background-color: var(--pink1);
+  color: var(--main-color);
+  border: 1px solid #F48BA7;
+}
+
+.pink_card .work_bottom {
+  border-top: 1.5px solid var(--pink1);
+}
+
+/* 두 번째 노란색 카드 */
+.yellow_card {
+  border: 6px solid #FDE5C3;
+  box-shadow: 0 9px 0 0 #E2B785;
+}
+
+.yellow_card .work_image_box {
+  background-color: #FDF0C8;
+  border-color: #F5C968;
+}
+
+.yellow_card .work_badge {
+  background-color: #FDF0C8;
+  color: var(--brown);
+  border: 1px solid #F5C968;
+}
+
+.yellow_card .work_bottom {
+  border-top: 1.5px solid #FDE5C3;
+}
+
+/* 세 번째 보라색 카드 */
+.purple_card {
+  border: 6px solid #EFE7F8;
+  box-shadow: 0 9px 0 0 #B695E2;
+}
+
+.purple_card .work_image_box {
+  background-color: #EFE7F8;
+  border-color: #B695E2;
+}
+
+.purple_card .work_badge {
+  background-color: #EFE7F8;
+  color: #7953A8;
+  border: 1px solid #B695E2;
+}
+
+.purple_card .work_bottom {
+  border-top: 1.5px solid #EFE7F8;
+}
+
+/* 작품 카드 더 보기 */
+.work_more {
+  background-color: transparent;
+  border: none;
+}

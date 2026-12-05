@@ -1,6 +1,8 @@
 /* 상단 바 */
 .top_bar {
+  width: 100%;
   height: 63px;
+  border-radius: 0;
   background-color: var(--pink1);
   color: var(--brown);
   display: flex;
@@ -58,8 +60,8 @@ main {
 
 /* 포장마차 전체 */
 .hero {
-  width: 100%;
-  max-width: 1757px;
+  width: calc(100% - 192px);
+  max-width: var(--container-width);
   height: 1828.25px;
   margin: 0 auto;
   background-image: url("../image/awning.png");
@@ -104,7 +106,7 @@ main {
 
 /* 캐릭터 이미지 */
 .main_character {
-  width: 1254px;
+  width: 1327px;
   max-width: 100%;
   height: auto;
   margin: 180px auto 0;
@@ -112,12 +114,12 @@ main {
 
 /* 작가 소개 전체 영역 */
 .about {
-  width: 100%;
-  max-width: 1728px;
-  margin: 168px auto 0;
+  width: calc(100% - 192px);
+  max-width: var(--container-width);
+  margin: var(--section-padding) auto 0;
   display: flex;
   align-items: center;
-  gap: 72px;
+  gap: var(--column-gap);
 }
 
 /* 왼쪽 콘텐츠 */
@@ -228,10 +230,108 @@ main {
   height: 652px;
   max-width: 100%;
   object-fit: contain;
-  transform: rotate(-1deg);
+  transform: rotate(1deg);
 }
 
 /* 만화 출처 배치 */
 .nagano_caption {
   padding: 24px 0;
+}
+
+/* 이전 작품과 세계관 전체 영역 */
+.works {
+  width: 100%;
+  margin-top: var(--section-padding);
+  padding: var(--section-padding) var(--page-margin);
+  background-color: #FFF9E7;
+  border-top: 6px solid #FDE5C3;
+  border-bottom: 6px solid #FDE5C3;
+}
+
+/* 섹션 제목과 소개 문구 */
+.works_header {
+  text-align: center;
+  padding-top: 6px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--title-gap);
+}
+
+/* 작품 카드 전체 배치 */
+.works_cards {
+  width: 100%;
+  max-width: var(--container-width);
+  margin: var(--content-gap) auto 0;
+  display: flex;
+  justify-content: center;
+  gap: var(--card-gap);
+}
+
+/* 작품 카드 내부 배치 */
+.work_card {
+  width: 544px;
+  min-height: 693.5px;
+  flex-shrink: 0;
+  padding: 84px 48px 42px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+/* 이미지 배경 박스 */
+.work_image_box {
+  width: 436px;
+  height: 300px;
+  flex-shrink: 0;
+  margin: 0 auto;
+  position: relative;
+  overflow: visible;
+}
+
+/* 곰 캐릭터 이미지 */
+.bear_image {
+  width: 300px;
+  height: auto;
+  position: absolute;
+  bottom: 30px;
+  left: 60%;
+  transform: translateX(-50%);
+}
+
+/* 치이카와 친구들 이미지 */
+.friends_image {
+  width: 365px;
+  height: auto;
+  position: absolute;
+  bottom: 18px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* SNS 연재 만화 이미지 */
+.sns_comic_image {
+  width: 270px;
+  height: auto;
+  position: absolute;
+  bottom: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* 카드 제목과 내용 */
+.work_text {
+  width: 436px;
+  margin: 24px auto 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding-bottom: 30px;
+}
+
+/* 카드 하단 구분선과 더 보기 */
+.work_bottom {
+  width: 436px;
+  margin: auto auto 0;
+  padding-top: 18px;
 }

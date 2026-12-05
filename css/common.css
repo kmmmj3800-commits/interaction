@@ -1,11 +1,22 @@
+/* 01 컬러 스타일 */
 :root {
   --pink1: #FEDFE7;
   --main-color: #F25278;
   --shadow-color: #F48BA7;
   --brown: #8D5B4C;
   --text-color: #4A3328;
+
+  /* 공통 그리드 및 여백 */
+  --container-width: 1728px;
+  --page-margin: 96px;
+  --section-padding: 144px;
+  --column-gap: 72px;
+  --card-gap: 48px;
+  --content-gap: 96px;
+  --title-gap: 15px;
 }
 
+/* 02 기본 태그 */
 body {
   font-family: "Jua", sans-serif;
   font-size: 21px;
@@ -139,7 +150,7 @@ button {
   color: var(--main-color);
 }
 
-/* 만화 */
+/* 만화 출처 */
 .nagano_caption {
   font-family: "Noto Sans KR", sans-serif;
   font-size: 18px;
@@ -147,4 +158,31 @@ button {
   line-height: 24px;
   color: var(--brown);
   text-align: center;
+}
+
+/* 이전 작품과 세계관 소개 문구 */
+.works_desc {
+  font-family: "Noto Sans KR", sans-serif;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 36px;
+  color: var(--brown);
+}
+
+/* 작품 카드 제목 */
+.work_title {
+  font-family: "Jua", sans-serif;
+  font-size: 36px;
+  font-weight: 400;
+  line-height: 48px;
+  color: #633B48;
+}
+
+/* 작품 카드 설명 */
+.work_desc {
+  font-family: "Noto Sans KR", sans-serif;
+  font-size: 21px;
+  font-weight: 400;
+  line-height: 30px;
+  color: var(--brown);
 }
