@@ -293,3 +293,40 @@ button {
   color: var(--text-color);
   text-decoration: none;
 }
+
+/* 한글 제목 자간 및 행간 */
+.main_title,
+.about_title,
+.work_title,
+.character_title {
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+/* 본문 가독성 개선 */
+.intro_text,
+.intro_desc,
+.about_desc,
+.works_desc,
+.work_desc,
+.timeline_card_desc {
+  letter-spacing: -0.015em;
+  line-height: 1.6;
+  word-break: keep-all;
+}
+
+/* 카드 소제목 */
+.anime_card_title,
+.timeline_card_title {
+  letter-spacing: -0.02em;
+  line-height: 1.4;
+}
+
+/* 버튼 글자 정렬 */
+button,
+.detail_button,
+.timeline_button,
+.timeline_link {
+  letter-spacing: -0.01em;
+  text-align: center;
+}

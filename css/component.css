@@ -187,11 +187,14 @@
 .work_badge {
   position: absolute;
   top: -18px;
-  right: 48px;
+  left: 50%;
+  right: auto;
+  margin-left: 84px;
   padding: 6px 18px;
   border-radius: 999px;
   font-size: 18px;
   line-height: 24px;
+  white-space: nowrap;
 }
 
 /* 작품 카드 이미지 영역 */
@@ -492,4 +495,36 @@
   background-color: #FFFFFF;
   border: 3px solid #FDE5C3;
   border-radius: 999px;
+}
+
+/* 공통 버튼 기본 색상 */
+.detail_button,
+.timeline_button {
+  background-color: #FFFFFF;
+  color: var(--main-color);
+  border-color: var(--main-color);
+  transition: 0.3s;
+}
+
+/* 공통 버튼 호버 효과 */
+.detail_button:hover,
+.timeline_button:hover {
+  background-color: var(--main-color);
+  color: #FFFFFF;
+  border-color: #FFFFFF;
+  transform: translateY(-5px);
+}
+
+/* 메뉴 버튼 기본 색상 유지 */
+.menu_button {
+  background-color: var(--main-color);
+  color: #FFFFFF;
+  border-color: #FFFFFF;
+}
+
+/* 메뉴 버튼 호버 효과 */
+.menu_button:hover {
+  background-color: var(--main-color);
+  color: #FFFFFF;
+  transform: translateY(-5px);
 }

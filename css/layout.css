@@ -910,3 +910,51 @@ main {
   height: 24px;
 }
 
+/* 메인 소개 배지 하단 여백 */
+.welcome {
+  margin-bottom: 18px;
+}
+
+/* 공통 버튼 그룹 간격 통일 */
+.main_buttons,
+.about_buttons,
+.character_more,
+.timeline_buttons,
+.anime_buttons,
+.movie_buttons {
+  gap: 58px;
+}
+
+/* 작가 소개 버튼 정렬 */
+.about_buttons {
+  justify-content: flex-start;
+}
+
+/* 캐릭터 소개 버튼 정렬 */
+.character_more {
+  justify-content: flex-start;
+}
+
+/* 애니메이션 버튼 정렬 */
+.anime_buttons {
+  width: 100%;
+  max-width: 864px;
+  margin: 36px auto 0;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+/* 영화 버튼 정렬 */
+.movie_buttons {
+  width: 100%;
+  max-width: 882px;
+  margin-top: 36px;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+/* 기존 버튼 크기 유지 */
+.anime_buttons > *,
+.movie_buttons > * {
+  flex: none;
+}
