@@ -36,6 +36,7 @@
 /* 공통 버튼 */
 .detail_button,
 .timeline_button {
+  display: inline-block;
   width: auto;
   height: auto;
   padding: 21px 48px;
@@ -43,18 +44,18 @@
   line-height: 36px;
   border-radius: 14998.5px;
   box-shadow: 0 9px 0 0 var(--main-color);
-}
-
-.detail_button {
-  background-color: var(--main-color);
-  color: #FFFFFF;
-  border: 3px solid #FFFFFF;
-}
-
-.timeline_button {
   background-color: #FFFFFF;
   color: var(--main-color);
   border: 3px solid var(--main-color);
+  transition: 0.3s;
+}
+
+/* 선택된 버튼 */
+.detail_button.active,
+.timeline_button.active {
+  background-color: var(--main-color);
+  color: #FFFFFF;
+  border-color: #FFFFFF;
 }
 
 /* 연도별 기록 카드 */
@@ -176,13 +177,6 @@
   border-right: 4.5px dashed #B695E2;
 }
 
-.work_tape {
-  width: 120px;
-  height: 36px;
-  top: -18px;
-  transform: translateX(-50%);
-}
-
 /* 작품 카드 배지 */
 .work_badge {
   position: absolute;
@@ -273,21 +267,6 @@
   border: none;
 }
 
-/* 캐릭터 소개 버튼 */
-.character_button {
-  width: auto;
-  height: auto;
-  padding: 21px 48px;
-  line-height: 36px;
-  transition: 0.3s;
-}
-
-.character_buttons .timeline_button:hover {
-  background-color: var(--main-color);
-  color: #FFFFFF;
-  border-color: #FFFFFF;
-}
-
 /* 캐릭터 프로필 카드 */
 .character_profile {
   background: linear-gradient(150deg,
@@ -352,13 +331,6 @@
 .timeline_buttons a {
   display: block;
   text-align: center;
-  transition: 0.3s;
-}
-
-.timeline_buttons .timeline_button:hover {
-  background-color: var(--main-color);
-  color: #FFFFFF;
-  border-color: #FFFFFF;
 }
 
 /* 중앙선 */
@@ -497,14 +469,6 @@
   border-radius: 999px;
 }
 
-/* 공통 버튼 기본 색상 */
-.detail_button,
-.timeline_button {
-  background-color: #FFFFFF;
-  color: var(--main-color);
-  border-color: var(--main-color);
-  transition: 0.3s;
-}
 
 /* 공통 버튼 호버 효과 */
 .detail_button:hover,
@@ -514,33 +478,6 @@
   border-color: #FFFFFF;
   transform: translateY(-5px);
 }
-
-/* 메뉴 버튼 기본 색상 유지 */
-.menu_button {
-  background-color: var(--main-color);
-  color: #FFFFFF;
-  border-color: #FFFFFF;
-}
-
-/* 메뉴 버튼 호버 효과 */
-.menu_button:hover {
-  background-color: var(--main-color);
-  color: #FFFFFF;
-  transform: translateY(-5px);
-}
-
-/* 캐릭터 선택 버튼 호버 */
-.character_button {
-  transition: 0.3s;
-}
-
-.character_button:hover {
-  background-color: var(--main-color);
-  color: #FFFFFF;
-  border-color: #FFFFFF;
-  transform: translateY(-5px);
-}
-
 
 /* 상단 메뉴 호버 */
 .menu li,
@@ -554,18 +491,92 @@
   color: var(--main-color);
 }
 
+/* 연도 카드 호버 */
+.year_card {
+  transition: transform 0.3s ease;
+}
+
+.year_card:hover {
+  transform: translateY(-20px);
+}
+
+/* 나가노 작가 카드 호버 */
+.nagano_card {
+  transition: transform 0.3s ease;
+}
+
+.nagano_card:hover {
+  transform: translateY(-20px) rotate(2deg);
+}
 
 /* 작품 및 일상 카드 호버 */
-.work_card,
-.life_card {
+.work_card {
   transition: 0.3s;
 }
 
-.work_card:hover,
-.life_card:hover {
-  transform: translateY(-8px);
+.work_card:hover {
+  transform: translateY(-15px);
 }
 
+/* 카드 색상 변화 */
+.pink_card:hover {
+  background-color: #FFF1F4;
+}
+
+.yellow_card:hover {
+  background-color: #FFF9E7;
+}
+
+.purple_card:hover {
+  background-color: #F7F2FC;
+}
+
+/* 작품 및 일상 카드 이미지 트랜지션 */
+.work_image_box,
+.life_image_box {
+  transition: transform 0.4s ease;
+}
+
+/* 카드 호버 시 이미지 확대 */
+.work_card:hover .work_image_box,
+.life_card:hover .life_image_box {
+  transform: scale(1.05);
+}
+
+/* 작품 카드 이미지 반복 움직임 */
+.bear_image,
+.friends_image,
+.sns_comic_image {
+  animation: floatingSoft 1.2s ease-in-out infinite alternate;
+}
+
+.friends_image {
+  animation-delay: 0.3s;
+}
+
+.sns_comic_image {
+  animation-delay: 0.6s;
+}
+
+/* 캐릭터 프로필 이미지 점프 */
+.character_profile:hover .character_image {
+  animation: characterJump 0.55s ease-in-out 2;
+}
+
+/* 일상 카드 이미지 반복 움직임 */
+.battle_image,
+.labor_image,
+.exam_image {
+  animation: floatingSoft 1.3s ease-in-out infinite alternate;
+}
+
+.labor_image {
+  animation-delay: 0.3s;
+}
+
+.exam_image {
+  animation-delay: 0.6s;
+}
 
 /* 타임라인 카드 호버 */
 .timeline_card {
@@ -576,18 +587,49 @@
   transform: scale(1.03);
 }
 
+/* 타임라인 카드 이미지 확대 */
+.timeline_image {
+  transition: transform 0.4s ease;
+}
+
+.timeline_card:hover .timeline_image {
+  transform: scale(1.08);
+}
+
+/* 타임라인 원형 표시점 호버 */
+.timeline_dot,
+.timeline_dot span {
+  transition: 0.3s ease;
+}
+
+.timeline_dot:hover {
+  background-color: var(--main-color);
+  transform: scale(1.25);
+}
+
+.timeline_dot:hover span {
+  background-color: #FFFFFF;
+}
 
 /* 애니메이션 및 영화 카드 호버 */
-.anime_card,
-.movie_card {
+.anime_card {
   transition: 0.3s;
 }
 
-.anime_card:hover,
-.movie_card:hover {
+.anime_card:hover {
   transform: translateY(-5px);
 }
 
+/* 애니메이션 이미지 및 영화 포스터 확대 */
+.anime_image,
+.movie_image {
+  transition: transform 0.4s ease;
+}
+
+.anime_image:hover,
+.movie_image:hover {
+  transform: scale(1.05);
+}
 
 /* 텍스트 링크 호버 */
 .timeline_link {
@@ -598,6 +640,10 @@
   color: var(--main-color);
 }
 
+.anime .timeline_link:hover,
+.movie .timeline_link:hover {
+  color: var(--shadow-color);
+}
 
 /* 하단 메뉴 호버 */
 .footer_nav a {
@@ -608,86 +654,12 @@
   color: var(--main-color);
 }
 
-
 /* SNS 버튼 호버 */
 .footer_sns_button {
   transition: 0.3s;
 }
 
 .footer_sns_button:hover {
+  background-color: var(--pink1);
   transform: scale(1.1);
-}
-
-/* 공통 등장 애니메이션 */
-@keyframes fadeUp {
-  from {
-    opacity: 0;
-    transform: translateY(24px);
-  }
-
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-
-/* 메인 웰컴 배지 등장 */
-.welcome {
-  animation: fadeUp 0.8s ease-out both;
-}
-
-/* 메인 제목 등장 */
-.main_title {
-  animation: fadeUp 0.8s ease-out 0.2s both;
-}
-
-/* 메인 소개글 등장 */
-.intro {
-  animation: fadeUp 0.8s ease-out 0.4s both;
-}
-
-/* 메인 버튼 등장 */
-.main_buttons {
-  animation: fadeUp 0.8s ease-out 0.6s both;
-}
-
-/* 메인 캐릭터 이미지 등장 */
-.main_character {
-  animation: fadeUp 1s ease-out 0.8s both;
-}
-/* 캐릭터 반복 애니메이션 */
-@keyframes floating {
-  from {
-    transform: translateY(0);
-  }
-
-  to {
-    transform: translateY(-11px);
-  }
-}
-
-/* 메인 캐릭터 움직임 */
-.main_character {
-  animation: fadeUp 0.6s ease-out 0.8s both,
-             floating 0.8s ease-in-out 1.4s infinite alternate;
-}
-
-/* 연도 카드 호버 */
-.year_card {
-  transition: transform 0.3s ease;
-}
-
-.year_card:hover {
-  transform: translateY(-20px);
-}
-
-
-/* 나가노 작가 카드 호버 */
-.nagano_card {
-  transition: transform 0.3s ease;
-}
-
-.nagano_card:hover {
-  transform: translateY(-20px) rotate(2deg);
 }

@@ -1,103 +1,153 @@
 <!doctype html>
+
 <html lang="ko">
 
 <head>
+
   <meta charset="UTF-8" />
+
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
   <title>치이카와의 성장 기록</title>
 
   <!-- 구글 폰트 -->
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
+
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
   <link href="https://fonts.googleapis.com/css2?family=Jua&display=swap" rel="stylesheet" />
+
   <link
+
     href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;700&family=Noto+Sans+KR:wght@400;500;700&display=swap"
+
     rel="stylesheet" />
 
   <!-- CSS 연결 -->
+
   <link rel="stylesheet" href="css/reset.css" />
+
   <link rel="stylesheet" href="css/common.css" />
+
   <link rel="stylesheet" href="css/layout.css" />
+
   <link rel="stylesheet" href="css/component.css" />
+
   <link rel="stylesheet" href="css/responsive.css" />
+
 </head>
 
 <body>
 
   <!-- 상단 바 -->
+
   <div class="top_bar">
+
     <p>먼.작.귀</p>
+
   </div>
 
   <!-- 메뉴바 -->
+
   <header class="header">
 
     <span class="logo">ちいかわ</span>
 
     <nav class="menu">
+
       <ul>
-        <li>소개</li>
-        <li>세계관</li>
-        <li>캐릭터</li>
-        <li>발자국</li>
-        <li>미디어</li>
+
+        <li><a href="#about">소개</a></li>
+
+        <li><a href="#world">세계관</a></li>
+
+        <li><a href="#character">캐릭터</a></li>
+
+        <li><a href="#timeline">발자국</a></li>
+
+        <li><a href="#media">미디어</a></li>
+
       </ul>
+
     </nav>
 
     <div class="header_right">
+
       <span class="search">⌕</span>
+
       <button class="menu_button">메뉴</button>
+
     </div>
 
   </header>
 
   <!-- 그라데이션 -->
+
   <div class="header_gradient"></div>
 
-  <main>
+  <main id="home">
 
     <!-- 메인 포장마차 -->
+
     <section class="hero">
 
       <div class="hero_content">
 
         <!-- 메인 텍스트 -->
+
         <div class="main_text">
 
           <div class="welcome">
+
             <p>Welcome to Chiikawa World!</p>
+
             <span>Official Archive</span>
+
           </div>
 
           <h1 class="main_title">치이카와의 성장 기록</h1>
 
           <p class="main_subtitle">
+
             ~ little doodle friends in cozy meadows ~
+
           </p>
 
           <!-- 소개 문구 -->
+
           <div class="intro">
 
             <p class="intro_text">
+
               작고 소중한 친구들의 따스하고 특별한 일상 이야기 — 나가노 작가의 펜 끝에서 탄생한 감동과 힐링의<br />
+
               세계로 여러분을 초대합니다.
+
             </p>
 
             <p class="intro_desc">
+
               먼가 작고 귀여운 녀석들을 소개합니다.
+
             </p>
 
           </div>
 
           <!-- 메인 버튼 -->
+
           <div class="main_buttons">
-            <button class="detail_button">상세보기</button>
-            <button class="timeline_button">타임라인</button>
+
+            <a class="detail_button" href="#about">상세보기</a>
+
+            <a class="timeline_button" href="#timeline">타임라인</a>
+
           </div>
 
         </div>
 
         <!-- 캐릭터 이미지 -->
+
         <img src="image/main_character.png" class="main_character" alt="치이카와 캐릭터" />
 
       </div>
@@ -105,25 +155,33 @@
     </section>
 
     <!-- 작가 나가노 소개 -->
-    <section class="about">
+
+    <section class="about" id="about">
 
       <!-- 왼쪽 콘텐츠 -->
+
       <div class="about_left">
 
         <div class="about_text">
 
           <h2 class="about_title">
+
             작가 나가노와 치이카와의<br />
+
             시작
+
           </h2>
 
           <p class="about_desc">
+
             2017년, 5월 나가노는 자신의 트위터(현 X)에 치이카와 캐릭터가 등장하는 만화를 게시하며 2020년에 본격적으로 연재를 시작했다.
+
           </p>
 
         </div>
 
         <!-- 연도별 기록 -->
+
         <div class="year_cards">
 
           <div class="year_card year_card_2020">
@@ -131,6 +189,7 @@
             <div class="card_tape yellow_tape"></div>
 
             <p class="year_number">2020</p>
+
             <p class="year_label">SNS 연재 시작</p>
 
           </div>
@@ -140,6 +199,7 @@
             <div class="card_tape green_tape"></div>
 
             <p class="year_number">2022</p>
+
             <p class="year_label">애니메이션 방영</p>
 
           </div>
@@ -147,13 +207,17 @@
         </div>
 
         <!-- 작가 소개 버튼 -->
+
         <div class="about_buttons">
 
           <button class="detail_button">더 보기</button>
 
           <a class="timeline_link" href="#timeline">
+
             <span>타임라인 보기</span>
+
             <span>&gt;</span>
+
           </a>
 
         </div>
@@ -161,9 +225,11 @@
       </div>
 
       <!-- 오른쪽 콘텐츠 -->
+
       <div class="about_right">
 
         <!-- 나가노 카드 -->
+
         <div class="nagano_card">
 
           <div class="card_tape yellow_tape nagano_tape"></div>
@@ -171,6 +237,7 @@
           <div class="nagano_inner">
 
             <!-- 작가 프로필 -->
+
             <div class="nagano_profile">
 
               <div class="profile_left">
@@ -180,8 +247,11 @@
                 <div class="profile_text">
 
                   <p class="profile_name">
+
                     나가노 (Nagano)
+
                     <span class="profile_check">✓</span>
+
                   </p>
 
                   <p class="profile_id">@ngntrtr</p>
@@ -195,12 +265,15 @@
             </div>
 
             <!-- 만화 이미지 -->
+
             <div class="nagano_comic">
 
               <img src="image/nagano.png" class="comic_image" alt="나가노 작가의 초기 치이카와 만화" />
 
               <p class="nagano_caption">
+
                 나가노 작가 트위터
+
               </p>
 
             </div>
@@ -214,24 +287,31 @@
     </section>
 
     <!-- 작가의 이전 작품과 세계관 -->
+
     <section class="works">
 
       <!-- 섹션 제목 -->
+
       <div class="works_header">
 
         <h2 class="about_title">작가의 이전 작품과 세계관</h2>
 
         <p class="works_desc">
+
           나가노는 치이카와 이전부터 '자기 츳코미 곰' 등의 캐릭터 작품을 제작했다. 이후 2017년 치이카와<br />
+
           캐릭터가 등장했으며, 2020년부터 독립된 SNS 계정에서 연재가 시작되었다.
+
         </p>
 
       </div>
 
       <!-- 작품 카드 -->
+
       <div class="works_cards">
 
         <!-- 첫 번째 카드 -->
+
         <article class="work_card pink_card">
 
           <div class="card_tape pink_tape work_tape"></div>
@@ -239,27 +319,37 @@
           <span class="work_badge">이전 작품</span>
 
           <!-- 이미지 -->
+
           <div class="work_image_box">
+
             <img src="image/bear.png" class="bear_image" alt="장미를 든 곰 캐릭터" />
+
           </div>
 
           <!-- 카드 제목과 설명 -->
+
           <div class="work_text">
 
             <h3 class="work_title">작가의 이전 작품</h3>
 
             <p class="work_desc">
+
               나가노는 '자기 츳코미 곰'을 활용한 LINE 스티커와 만화를 제작했으며, 2016년 LINE 크리에이터스 스티커 월간 MVP를 수상했다.
+
             </p>
 
           </div>
 
           <!-- 더 보기 -->
+
           <div class="work_bottom">
 
             <button class="timeline_link work_more">
+
               <span>더 보기</span>
+
               <span>&gt;</span>
+
             </button>
 
           </div>
@@ -267,6 +357,7 @@
         </article>
 
         <!-- 두 번째 카드 -->
+
         <article class="work_card yellow_card">
 
           <div class="card_tape yellow_tape work_tape"></div>
@@ -274,27 +365,37 @@
           <span class="work_badge">작품 소개</span>
 
           <!-- 이미지 -->
+
           <div class="work_image_box">
+
             <img src="image/friends.png" class="friends_image" alt="치이카와와 하치와레, 우사기" />
+
           </div>
 
           <!-- 카드 제목과 설명 -->
+
           <div class="work_text">
 
             <h3 class="work_title">작은 먼작귀 세계</h3>
 
             <p class="work_desc">
+
               치이카와는 '뭔가 작고 귀여운 녀석'을 뜻하는 일본어 표현의 줄임말이다. 작품에는 치이카와, 하치와레, 우사기 등의 캐릭터가 등장한다.
+
             </p>
 
           </div>
 
           <!-- 더 보기 -->
+
           <div class="work_bottom">
 
             <button class="timeline_link work_more">
+
               <span>더 보기</span>
+
               <span>&gt;</span>
+
             </button>
 
           </div>
@@ -302,6 +403,7 @@
         </article>
 
         <!-- 세 번째 카드 -->
+
         <article class="work_card purple_card">
 
           <div class="card_tape purple_tape work_tape"></div>
@@ -309,27 +411,37 @@
           <span class="work_badge">사건</span>
 
           <!-- 이미지 -->
+
           <div class="work_image_box">
+
             <img src="image/comic.png" class="sns_comic_image" alt="치이카와 SNS 연재 만화" />
+
           </div>
 
           <!-- 카드 제목과 설명 -->
+
           <div class="work_text">
 
             <h3 class="work_title">SNS 연재의 시작</h3>
 
             <p class="work_desc">
+
               치이카와는 2020년 1월부터 별도의 트위터 계정을 통해 연재되었다. 캐릭터들의 일상과 다양한 사건을 다룬 만화가 게시되었다.
+
             </p>
 
           </div>
 
           <!-- 더 보기 -->
+
           <div class="work_bottom">
 
             <button class="timeline_link work_more">
+
               <span>더 보기</span>
+
               <span>&gt;</span>
+
             </button>
 
           </div>
@@ -341,60 +453,79 @@
     </section>
 
     <!-- 서로 다른 매력의 주인공들 -->
-    <section class="character">
+
+    <section class="character" id="character">
 
       <!-- 섹션 제목 -->
+
       <div class="character_header">
 
         <h2 class="about_title">서로 다른 매력의 주인공들</h2>
 
         <p class="works_desc">
+
           「치이카와」에는 치이카와, 하치와레, 우사기 등 여러 캐릭터가 등장한다. 이들은 풀 뽑기와 토벌 등의<br />
+
           일을 하며 생활하고, 친구들과 함께 다양한 사건을 겪는다.
+
         </p>
 
       </div>
 
       <!-- 캐릭터 선택 버튼 -->
+
       <div class="character_buttons">
 
-        <button class="detail_button character_button">치이카와</button>
+        <button class="detail_button character_button active">치이카와</button>
+
         <button class="timeline_button character_button">하치와레</button>
+
         <button class="timeline_button character_button">우사기</button>
 
       </div>
 
       <!-- 캐릭터 프로필 카드 -->
+
       <article class="character_profile">
 
         <!-- 캐릭터 이미지 -->
+
         <img src="image/chiikawa.png" class="character_image" alt="치이카와" />
 
         <!-- 오른쪽 콘텐츠 -->
+
         <div class="character_info">
 
           <!-- 프로필 배지 -->
+
           <div class="character_badge">Chiikawa Profile</div>
 
           <!-- 캐릭터 제목과 설명 -->
+
           <div class="character_text">
 
             <h3 class="character_title">치이카와</h3>
 
             <p class="work_desc">
+
               치이카와는 작고 하얀 외형을 가진 작품의 주인공이다. 겁이 많고 자주 눈물을 흘리며, 풀 뽑기와 토벌 등의 일을 하며 생활한다.
+
             </p>
 
           </div>
 
           <!-- 캐릭터 소개 버튼 -->
+
           <div class="character_more">
 
             <button class="detail_button character_button">더 보기</button>
 
             <button class="timeline_link work_more">
+
               <span>자세히</span>
+
               <span>&gt;</span>
+
             </button>
 
           </div>
@@ -406,29 +537,37 @@
     </section>
 
     <!-- 귀여운 세계 속 현실적인 일상 -->
-    <section class="life">
+
+    <section class="life" id="world">
 
       <!-- 상단 그라데이션 -->
+
       <div class="life_gradient"></div>
 
       <div class="life_content">
 
         <!-- 섹션 제목 -->
+
         <div class="life_header">
 
           <h2 class="about_title">귀여운 세계 속 현실적인 일상</h2>
 
           <p class="works_desc">
+
             귀여운 캐릭터들이 살아가는 치이카와의 세계에는 노동과 시험, 위험한 토벌까지 존재한다. 현실과<br />
+
             닮은 일상 속에서 친구들과 함께 살아가는 모습이 작품만의 독특한 매력을 만든다.
+
           </p>
 
         </div>
 
         <!-- 일상 카드 -->
+
         <div class="life_cards">
 
           <!-- 첫 번째 카드 -->
+
           <article class="work_card pink_card life_card">
 
             <div class="card_tape pink_tape"></div>
@@ -436,6 +575,7 @@
             <h3 class="character_title">토벌</h3>
 
             <!-- 이미지 -->
+
             <div class="life_image_box">
 
               <img src="image/battle.png" class="battle_image" alt="토벌하는 하치와레" />
@@ -443,16 +583,21 @@
             </div>
 
             <!-- 카드 설명 -->
+
             <p class="work_desc">
+
               위험한 괴물을 물리치고 보수를 받는 일이다. 귀여운 외모와 달리 긴장감 넘치는 상황이 펼쳐진다.
+
             </p>
 
             <!-- 해시태그 -->
+
             <p class="life_tag pink_tag">#토벌</p>
 
           </article>
 
           <!-- 두 번째 카드 -->
+
           <article class="work_card yellow_card life_card">
 
             <div class="card_tape yellow_tape"></div>
@@ -460,6 +605,7 @@
             <h3 class="character_title">노동</h3>
 
             <!-- 이미지 -->
+
             <div class="life_image_box">
 
               <img src="image/work.png" class="labor_image" alt="노동하는 치이카와" />
@@ -467,16 +613,21 @@
             </div>
 
             <!-- 카드 설명 -->
+
             <p class="work_desc">
+
               풀을 뽑거나 채집하는 등 다양한 일을 하며 돈을 번다. 먹고 싶은 것을 사기 위해 일하는 모습이 현실과 닮아 있다.
+
             </p>
 
             <!-- 해시태그 -->
+
             <p class="life_tag yellow_tag">#노동</p>
 
           </article>
 
           <!-- 세 번째 카드 -->
+
           <article class="work_card purple_card life_card">
 
             <div class="card_tape purple_tape"></div>
@@ -484,6 +635,7 @@
             <h3 class="character_title">자격 시험</h3>
 
             <!-- 이미지 -->
+
             <div class="life_image_box">
 
               <img src="image/exam.png" class="exam_image" alt="풀 뽑기 자격증" />
@@ -491,11 +643,15 @@
             </div>
 
             <!-- 카드 설명 -->
+
             <p class="work_desc">
+
               더 나은 벌이를 위해 자격시험을 준비하기도 한다. 공부하고 시험에 도전하는 모습에서 현실적인 공감을 느낄 수 있다.
+
             </p>
 
             <!-- 해시태그 -->
+
             <p class="life_tag purple_tag">#자격시험</p>
 
           </article>
@@ -505,12 +661,15 @@
       </div>
 
     </section>
+
     <!-- 작은 발자국이 남긴 긴 여정 -->
+
     <section class="timeline" id="timeline">
 
       <div class="timeline_content">
 
         <!-- 섹션 제목과 버튼 -->
+
         <div class="timeline_header">
 
           <div class="timeline_heading">
@@ -518,25 +677,29 @@
             <h2 class="about_title">작은 발자국이 남긴 긴 여정</h2>
 
             <p class="works_desc">
+
               2017년의 첫 만화에서 2024년까지, 치이카와가 걸어온 길을 연도별로 따라간다.
+
             </p>
 
           </div>
 
           <div class="timeline_buttons">
 
-            <a class="detail_button character_button" href="#">처음으로</a>
+            <a class="detail_button character_button" href="#home">처음으로</a>
 
-            <a class="timeline_button character_button" href="#timeline_records">연표 보기</a>
+            <a class="timeline_button character_button active" href="#timeline_records">연표 보기</a>
 
           </div>
 
         </div>
 
         <!-- 연도별 타임라인 -->
+
         <div class="timeline_cards" id="timeline_records">
 
           <!-- 중앙선 -->
+
           <div class="timeline_line" aria-hidden="true">
 
             <div class="timeline_line_dash"></div>
@@ -544,6 +707,7 @@
           </div>
 
           <!-- 첫 번째 기록 -->
+
           <div class="timeline_item timeline_down">
 
             <article class="timeline_card">
@@ -563,7 +727,9 @@
                 </div>
 
                 <p class="timeline_card_desc">
+
                   나가노가 SNS에 치이카와 만화를 처음 올렸다.
+
                 </p>
 
               </div>
@@ -571,10 +737,13 @@
             </article>
 
             <!-- 원형 표시점 -->
+
             <div class="timeline_marker" aria-hidden="true">
 
               <div class="timeline_dot">
+
                 <span></span>
+
               </div>
 
               <div class="timeline_connector"></div>
@@ -586,6 +755,7 @@
           </div>
 
           <!-- 두 번째 기록 -->
+
           <div class="timeline_item timeline_up">
 
             <article class="timeline_card">
@@ -605,7 +775,9 @@
                 </div>
 
                 <p class="timeline_card_desc">
+
                   팬들이 만화를 공유하며 이야기가 퍼졌다. 치이카와의 하루가 사람들의 일상에 스며들었다.
+
                 </p>
 
               </div>
@@ -613,10 +785,13 @@
             </article>
 
             <!-- 원형 표시점 -->
+
             <div class="timeline_marker" aria-hidden="true">
 
               <div class="timeline_dot">
+
                 <span></span>
+
               </div>
 
               <div class="timeline_connector"></div>
@@ -628,6 +803,7 @@
           </div>
 
           <!-- 세 번째 기록 -->
+
           <div class="timeline_item timeline_down">
 
             <article class="timeline_card">
@@ -647,7 +823,9 @@
                 </div>
 
                 <p class="timeline_card_desc">
+
                   첫 굿즈가 나왔다. 인형과 문구가 팬들의 책상 위에 놓였다.
+
                 </p>
 
               </div>
@@ -655,10 +833,13 @@
             </article>
 
             <!-- 원형 표시점 -->
+
             <div class="timeline_marker" aria-hidden="true">
 
               <div class="timeline_dot">
+
                 <span></span>
+
               </div>
 
               <div class="timeline_connector"></div>
@@ -670,6 +851,7 @@
           </div>
 
           <!-- 네 번째 기록 -->
+
           <div class="timeline_item timeline_up">
 
             <article class="timeline_card">
@@ -689,7 +871,9 @@
                 </div>
 
                 <p class="timeline_card_desc">
+
                   TV 애니메이션이 방영되었다. 목소리와 움직임으로 캐릭터들을 만날 수 있게 되었다.
+
                 </p>
 
               </div>
@@ -697,10 +881,13 @@
             </article>
 
             <!-- 원형 표시점 -->
+
             <div class="timeline_marker" aria-hidden="true">
 
               <div class="timeline_dot">
+
                 <span></span>
+
               </div>
 
               <div class="timeline_connector"></div>
@@ -712,6 +899,7 @@
           </div>
 
           <!-- 다섯 번째 기록 -->
+
           <div class="timeline_item timeline_down">
 
             <article class="timeline_card">
@@ -731,7 +919,9 @@
                 </div>
 
                 <p class="timeline_card_desc">
+
                   더 넓은 미디어로 이어지는 치이카와의 이야기를 담은 기록이다.
+
                 </p>
 
               </div>
@@ -739,10 +929,13 @@
             </article>
 
             <!-- 원형 표시점 -->
+
             <div class="timeline_marker" aria-hidden="true">
 
               <div class="timeline_dot">
+
                 <span></span>
+
               </div>
 
               <div class="timeline_connector"></div>
@@ -758,47 +951,61 @@
       </div>
 
     </section>
+
     <!-- 움직이기 시작한 치이카와 -->
-    <section class="anime">
+
+    <section class="anime" id="media">
 
       <div class="anime_content">
 
         <!-- 섹션 제목 -->
+
         <div class="anime_header">
 
           <h2 class="about_title">움직이기 시작한 치이카와</h2>
 
           <p class="works_desc">
+
             만화 속 정지된 그림이 화면에서 숨을 쉬기 시작했다. 목소리가 더해지고 움직임이 생기면서<br />
+
             치이카와는 새로운 생명을 얻었다.
+
           </p>
 
         </div>
 
         <!-- 애니메이션 이미지 -->
+
         <img src="image/anime_main.png" class="anime_image" alt="치이카와 TV 애니메이션" />
 
         <!-- 애니메이션 소개 카드 -->
+
         <div class="anime_cards">
 
           <!-- 첫 번째 카드 -->
+
           <article class="anime_card">
 
             <h3 class="anime_card_title anime_pink_title">방영시작</h3>
 
             <p class="work_desc">
+
               2022년, TV 애니메이션이 첫 방영을 시작했다. 치이카와의 하루가 매주 안방으로 찾아왔다.
+
             </p>
 
           </article>
 
           <!-- 두 번째 카드 -->
+
           <article class="anime_card">
 
             <h3 class="anime_card_title">새로운 매력</h3>
 
             <p class="work_desc">
+
               성우의 목소리와 섬세한 움직임이 캐릭터에 온기를 불어넣었다. 만화에서는 느낄 수 없던 감정이 살아났다.
+
             </p>
 
           </article>
@@ -806,13 +1013,17 @@
         </div>
 
         <!-- 애니메이션 소개 버튼 -->
+
         <div class="anime_buttons">
 
           <button class="detail_button character_button">더 보기</button>
 
           <a class="timeline_link" href="#timeline">
+
             <span>타임라인 보기</span>
+
             <span>&gt;</span>
+
           </a>
 
         </div>
@@ -820,67 +1031,97 @@
       </div>
 
     </section>
+
     <!-- 스크린으로 확장된 치이카와의 세계 -->
+
     <section class="movie" id="movie">
 
       <!-- 상단 필름 띠 -->
+
       <div class="movie_film" aria-hidden="true">
+
         <span></span>
+
         <span></span>
+
         <span></span>
+
         <span></span>
+
         <span></span>
+
         <span></span>
+
         <span></span>
+
         <span></span>
+
         <span></span>
+
         <span></span>
+
         <span></span>
+
         <span></span>
+
       </div>
 
       <!-- 영화 소개 콘텐츠 -->
+
       <div class="movie_content">
 
         <!-- 영화 포스터 -->
+
         <img src="image/movie_main.png" class="movie_image" alt="치이카와 극장판 포스터" />
 
         <!-- 영화 소개 -->
+
         <div class="movie_info">
 
           <!-- 섹션 제목 -->
+
           <div class="movie_header">
 
             <h2 class="about_title">스크린으로 확장된 치이카와의 세계</h2>
 
             <p class="works_desc">
+
               SNS의 작은 만화에서 시작된 치이카와의 이야기가 마침내 극장으로 이어졌다.
+
               2026년 9월 30일<br /> 개봉한 첫 극장판 「인어 섬의 비밀」은 치이카와가 새로운 무대로 확장된 성장의 순간을 보여준다.
+
             </p>
 
           </div>
 
           <!-- 영화 소개 카드 -->
+
           <div class="movie_cards">
 
             <!-- 첫 번째 카드 -->
+
             <article class="anime_card">
 
               <h3 class="anime_card_title anime_pink_title">작품 소개</h3>
 
               <p class="work_desc">
+
                 수상한 초대장을 따라 특별한 섬으로 향한 치이카와와 친구들. 설렘 가득한 여행 속에서 예상치 못한 비밀을 마주한다.
+
               </p>
 
             </article>
 
             <!-- 두 번째 카드 -->
+
             <article class="anime_card">
 
               <h3 class="anime_card_title">의미</h3>
 
               <p class="work_desc">
+
                 SNS 연재에서 시작해 영화 주인공이 되기까지. 치이카와의 성장은 작은 발걸음의 힘을 보여준다.
+
               </p>
 
             </article>
@@ -888,13 +1129,17 @@
           </div>
 
           <!-- 영화 소개 버튼 -->
+
           <div class="movie_buttons">
 
             <button class="detail_button character_button">더 보기</button>
 
             <a class="timeline_link" href="#movie">
+
               <span>영화 보기</span>
+
               <span>&gt;</span>
+
             </a>
 
           </div>
@@ -904,41 +1149,63 @@
       </div>
 
       <!-- 하단 필름 띠 -->
+
       <div class="movie_film" aria-hidden="true">
+
         <span></span>
+
         <span></span>
+
         <span></span>
+
         <span></span>
+
         <span></span>
+
         <span></span>
+
         <span></span>
+
         <span></span>
+
         <span></span>
+
         <span></span>
+
         <span></span>
+
         <span></span>
+
       </div>
 
     </section>
+
   </main>
+
   <!-- 푸터 -->
+
   <footer class="footer">
 
     <div class="footer_content">
 
       <!-- 로고 및 저작권 -->
+
       <div class="footer_info">
 
         <p class="footer_logo">ちいかわ</p>
 
         <p class="footer_copy">
+
           © Nagano / Chiikawa Committee. All Rights Reserved. · Made with love &amp;
+
           butter
+
         </p>
 
       </div>
 
       <!-- 하단 메뉴 -->
+
       <nav class="footer_nav">
 
         <a href="#home">홈</a>
@@ -954,14 +1221,19 @@
       </nav>
 
       <!-- SNS 버튼 -->
+
       <div class="footer_sns">
 
-        <a href="https://x.com/ngnchiikawa" class="footer_sns_button">
+        <a href="https://x.com/ngnchiikawa" class="footer_sns_button" target="_blank" rel="noopener noreferrer">
+
           <img src="image/footer_x.png" alt="치이카와 X" />
+
         </a>
 
-        <a href="https://www.instagram.com/" class="footer_sns_button">
+        <a href="https://www.instagram.com/ngnchiikawa/" class="footer_sns_button" target="_blank" rel="noopener noreferrer">
+
           <img src="image/footer_instagram.png" alt="인스타그램" />
+
         </a>
 
       </div>
@@ -969,6 +1241,7 @@
     </div>
 
   </footer>
+
 </body>
 
 </html>

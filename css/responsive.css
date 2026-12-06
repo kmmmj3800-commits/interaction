@@ -1,42 +1,4 @@
-/* 전체 화면 상단 바 고정 */
-.top_bar {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  z-index: 1001;
-}
-
-/* 전체 화면 메뉴바 고정 */
-.header {
-  position: fixed;
-  top: 63px;
-  left: 0;
-  width: 100%;
-  z-index: 1000;
-  background-color: #FFFFFF;
-}
-
-/* 메뉴바 하단 그라데이션 고정 */
-.header_gradient {
-  position: fixed;
-  top: 183px;
-  left: 0;
-  width: 100%;
-  z-index: 999;
-}
-
-/* 고정 메뉴바 공간 확보 */
-body {
-  padding-top: 201px;
-}
-
-
-/* 태블릿 */
-@media (min-width: 768px) and (max-width: 1023px) {}
-
-
-/* 중간 크기 PC */
+/* 중간 크기 PC 및 태블릿 */
 @media (min-width: 768px) and (max-width: 1919px) {
 
   /* 공통 여백 */
@@ -54,6 +16,13 @@ body {
     font-size: 1.1vw;
     word-break: keep-all;
     padding-top: 10.46875vw;
+  }
+
+  /* 섹션 이동 시 고정 메뉴바 공간 확보 */
+  main,
+  main section,
+  #timeline_records {
+    scroll-margin-top: 10.46875vw;
   }
 
   /* 공통 제목 */
@@ -80,11 +49,6 @@ body {
   .character_title {
     font-size: 2vw;
     line-height: 1.3;
-  }
-
-  /* 공통 이미지 */
-  img {
-    max-width: 100%;
   }
 
   /* PC 전용 줄바꿈 */
@@ -143,12 +107,12 @@ body {
   }
 
   .menu_button {
-  width: 5.8vw;
-  height: 3.5vw;
-  font-size: 1.1vw;
-  border-width: 0.15vw;
-  box-shadow: 0 0.45vw 0 0 var(--shadow-color);
-}
+    width: 5.8vw;
+    height: 3.5vw;
+    font-size: 1.1vw;
+    border-width: 0.15vw;
+    box-shadow: 0 0.45vw 0 0 var(--shadow-color);
+  }
 
   /* 메뉴바 하단 그라데이션 */
   .header_gradient {
@@ -199,7 +163,7 @@ body {
   }
 
   .main_buttons {
-    gap: 3vw;
+    gap: 3.0208vw;
     margin-top: 2.5vw;
   }
 
@@ -253,7 +217,7 @@ body {
   }
 
   .about_buttons {
-    gap: 1.5vw;
+    gap: 3.0208vw;
   }
 
   /* 나가노 카드 */
@@ -365,8 +329,25 @@ body {
     top: -0.9375vw;
   }
 
+  /* 연도별 기록 테이프 */
+  .year_card .card_tape {
+    width: 5vw;
+    height: 1.25vw;
+    top: -0.625vw;
+  }
+
+  /* 나가노 카드 테이프 */
+  .nagano_tape {
+    width: 7.5vw;
+    height: 2.1875vw;
+    top: -1.09375vw;
+  }
+
+  /* 작품 카드 배지 */
   .work_badge {
-    right: 2vw;
+    left: 50%;
+    right: auto;
+    margin-left: 4.375vw;
     font-size: 0.95vw;
     line-height: 1.5;
     padding: 0.3vw 0.8vw;
@@ -412,7 +393,7 @@ body {
 
   .character_more {
     margin-top: 1.5vw;
-    gap: 1.2vw;
+    gap: 3.0208vw;
   }
 
 
@@ -472,7 +453,7 @@ body {
   }
 
   .timeline_buttons {
-    gap: 1.2vw;
+    gap: 3.0208vw;
   }
 
   .timeline_cards {
@@ -496,6 +477,12 @@ body {
   .timeline_card {
     padding: 1.5vw;
     border-radius: 2.2vw;
+  }
+
+  .timeline_card .card_tape {
+    width: 5vw;
+    height: 1.25vw;
+    top: -0.625vw;
   }
 
   .timeline_up .timeline_card {
@@ -592,7 +579,7 @@ body {
   .anime_cards {
     width: 90%;
     gap: 2.2vw;
-    margin: 1.5vw auto 0;
+    margin: -1.5vw auto 0;
   }
 
   .anime_card {
@@ -606,8 +593,9 @@ body {
   }
 
   .anime_buttons {
+    width: 90%;
     margin-top: 1.8vw;
-    gap: 1.5vw;
+    gap: 3.0208vw;
   }
 
 
@@ -639,8 +627,9 @@ body {
   }
 
   .movie_buttons {
+    width: 100%;
     margin-top: 3vw;
-    gap: 1.5vw;
+    gap: 3.0208vw;
   }
 
 
@@ -712,12 +701,18 @@ body {
   /* 모바일 공통 스타일 */
   body {
     font-size: 12px;
-    padding-top: 72px;
+    padding-top: 80px;
     word-break: keep-all;
   }
 
+  /* 섹션 이동 시 고정 메뉴바 공간 확보 */
+  main,
+  main section,
+  #timeline_records {
+    scroll-margin-top: 80px;
+  }
+
   img {
-    max-width: 100%;
     height: auto;
   }
 
@@ -774,7 +769,6 @@ body {
 
   /* 상단 바 */
   .top_bar {
-    width: 100%;
     height: 24px;
     font-size: 10px;
   }
@@ -782,7 +776,6 @@ body {
   /* 메뉴바 */
   .header {
     top: 24px;
-    width: 100%;
     height: 48px;
     padding: 0 20px;
   }
@@ -813,7 +806,9 @@ body {
     box-shadow: 0 3px 0 0 var(--shadow-color);
   }
 
+  /* 메뉴바 하단 그라데이션 */
   .header_gradient {
+    top: 72px;
     height: 8px;
   }
 
@@ -883,7 +878,7 @@ body {
   /* 메인 버튼 */
   .main_buttons {
     margin-top: 18px;
-    gap: 12px;
+    gap: 16px;
   }
 
   /* 메인 캐릭터 이미지 */
@@ -964,6 +959,10 @@ body {
     border-width: 3px;
     border-radius: 22px;
     transform: none;
+  }
+
+  .nagano_card:hover {
+    transform: translateY(-20px);
   }
 
   .nagano_inner {
@@ -1077,7 +1076,9 @@ body {
   /* 작품 배지 */
   .work_badge {
     top: -8px;
-    right: 16px;
+    left: 50%;
+    right: auto;
+    margin-left: 39px;
     font-size: 10px;
     line-height: 14px;
     padding: 3px 8px;
@@ -1243,7 +1244,7 @@ body {
   }
 
   .timeline_buttons {
-    gap: 12px;
+    gap: 16px;
   }
 
   /* 타임라인 세로 배치 */
@@ -1290,10 +1291,12 @@ body {
 
   .timeline_card_text {
     gap: 6px;
+    min-width: 0;
   }
 
   .timeline_card_head {
     gap: 6px;
+    flex-wrap: wrap;
   }
 
   .timeline_year {
@@ -1354,7 +1357,9 @@ body {
   }
 
   .anime_buttons {
+    width: 100%;
     margin: 20px auto 0;
+    justify-content: flex-start;
     gap: 16px;
   }
 
@@ -1401,7 +1406,9 @@ body {
   }
 
   .movie_buttons {
+    width: 100%;
     margin-top: 20px;
+    justify-content: flex-start;
     gap: 16px;
   }
 
@@ -1461,89 +1468,6 @@ body {
   .footer_sns_button img {
     width: 14px;
     height: 14px;
-  }
-
-}
-
-
-/* 중간 크기 화면 버튼 간격 */
-@media (min-width: 768px) and (max-width: 1919px) {
-
-  .main_buttons,
-  .about_buttons,
-  .character_more,
-  .timeline_buttons,
-  .anime_buttons,
-  .movie_buttons {
-    gap: 3.0208vw;
-  }
-
-  .anime_buttons {
-    width: 90%;
-  }
-
-  .movie_buttons {
-    width: 100%;
-  }
-
-}
-
-
-/* 모바일 버튼 간격 */
-@media (max-width: 767px) {
-
-  .main_buttons,
-  .about_buttons,
-  .character_more,
-  .timeline_buttons,
-  .anime_buttons,
-  .movie_buttons {
-    gap: 16px;
-  }
-
-  .anime_buttons,
-  .movie_buttons {
-    width: 100%;
-    justify-content: flex-start;
-  }
-
-}
-
-
-/* 중간 크기 화면 배지 위치 */
-@media (min-width: 768px) and (max-width: 1919px) {
-
-  .work_badge {
-    left: 50%;
-    right: auto;
-    margin-left: 4.375vw;
-  }
-
-}
-
-
-/* 모바일 배지 위치 */
-@media (max-width: 767px) {
-
-  .work_badge {
-    left: 50%;
-    right: auto;
-    margin-left: 39px;
-  }
-
-}
-
-
-/* 모바일 고정 영역 조정 */
-@media (max-width: 767px) {
-
-  .header_gradient {
-    top: 72px;
-    height: 8px;
-  }
-
-  body {
-    padding-top: 80px;
   }
 
 }

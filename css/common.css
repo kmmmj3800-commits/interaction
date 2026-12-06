@@ -45,7 +45,8 @@ button {
   font-family: "Jua", sans-serif;
   font-size: 108px;
   font-weight: 400;
-  line-height: 108px;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
   color: var(--text-color);
 }
 
@@ -68,13 +69,17 @@ button {
 .intro_text {
   font-size: 24px;
   font-weight: 500;
-  line-height: 36px;
+  line-height: 1.6;
+  letter-spacing: -0.015em;
+  word-break: keep-all;
 }
 
 .intro_desc {
   font-size: 21px;
   font-weight: 400;
-  line-height: 30px;
+  line-height: 1.6;
+  letter-spacing: -0.015em;
+  word-break: keep-all;
 }
 
 /* 섹션 제목 */
@@ -82,7 +87,8 @@ button {
   font-family: "Jua", sans-serif;
   font-size: 72px;
   font-weight: 400;
-  line-height: 72px;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
   color: #633B48;
 }
 
@@ -90,7 +96,9 @@ button {
   font-family: "Noto Sans KR", sans-serif;
   font-size: 24px;
   font-weight: 400;
-  line-height: 36px;
+  line-height: 1.6;
+  letter-spacing: -0.015em;
+  word-break: keep-all;
   color: var(--brown);
 }
 
@@ -159,7 +167,9 @@ button {
   font-family: "Noto Sans KR", sans-serif;
   font-size: 24px;
   font-weight: 400;
-  line-height: 36px;
+  line-height: 1.6;
+  letter-spacing: -0.015em;
+  word-break: keep-all;
   color: var(--brown);
 }
 
@@ -167,7 +177,8 @@ button {
   font-family: "Jua", sans-serif;
   font-size: 36px;
   font-weight: 400;
-  line-height: 48px;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
   color: #633B48;
 }
 
@@ -175,7 +186,9 @@ button {
   font-family: "Noto Sans KR", sans-serif;
   font-size: 21px;
   font-weight: 400;
-  line-height: 30px;
+  line-height: 1.6;
+  letter-spacing: -0.015em;
+  word-break: keep-all;
   color: var(--brown);
 }
 
@@ -184,7 +197,8 @@ button {
   font-family: "Jua", sans-serif;
   font-size: 45px;
   font-weight: 400;
-  line-height: 54px;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
   color: #633B48;
 }
 
@@ -209,7 +223,8 @@ button {
   font-family: "Jua", sans-serif;
   font-size: 18px;
   font-weight: 400;
-  line-height: 24px;
+  line-height: 1.4;
+  letter-spacing: -0.02em;
   color: var(--brown);
 }
 
@@ -218,7 +233,9 @@ button {
   font-family: "Noto Sans KR", sans-serif;
   font-size: 16px;
   font-weight: 400;
-  line-height: 30px;
+  line-height: 1.6;
+  letter-spacing: -0.015em;
+  word-break: keep-all;
   color: var(--brown);
 }
 
@@ -242,7 +259,8 @@ button {
   font-family: "Jua", sans-serif;
   font-size: 21px;
   font-weight: 400;
-  line-height: 30px;
+  line-height: 1.4;
+  letter-spacing: -0.02em;
   color: var(--brown);
 }
 
@@ -291,35 +309,6 @@ button {
   font-weight: 400;
   line-height: 30px;
   color: var(--text-color);
-  text-decoration: none;
-}
-
-/* 한글 제목 자간 및 행간 */
-.main_title,
-.about_title,
-.work_title,
-.character_title {
-  letter-spacing: -0.02em;
-  line-height: 1.2;
-}
-
-/* 본문 가독성 개선 */
-.intro_text,
-.intro_desc,
-.about_desc,
-.works_desc,
-.work_desc,
-.timeline_card_desc {
-  letter-spacing: -0.015em;
-  line-height: 1.6;
-  word-break: keep-all;
-}
-
-/* 카드 소제목 */
-.anime_card_title,
-.timeline_card_title {
-  letter-spacing: -0.02em;
-  line-height: 1.4;
 }
 
 /* 버튼 글자 정렬 */
@@ -331,3 +320,103 @@ button,
   text-align: center;
 }
 
+
+/* 공통 등장 애니메이션 */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 메인 캐릭터 반복 점프 */
+@keyframes bouncing {
+  0% {
+    transform: translateY(0) scale(1);
+  }
+
+  15% {
+    transform: translateY(0) scale(1.03, 0.97);
+  }
+
+  35% {
+    transform: translateY(-30px) scale(1);
+  }
+
+  55% {
+    transform: translateY(0);
+  }
+
+  75% {
+    transform: translateY(-18px);
+  }
+
+  90% {
+    transform: translateY(0);
+  }
+
+  100% {
+    transform: translateY(0);
+  }
+}
+
+/* 카드 이미지 반복 애니메이션 */
+@keyframes floatingSoft {
+  from {
+    translate: 0 0;
+  }
+
+  to {
+    translate: 0 -12px;
+  }
+}
+
+/* 캐릭터 점프 애니메이션 */
+@keyframes characterJump {
+  0% {
+    transform: translateY(0) scale(1);
+  }
+
+  25% {
+    transform: translateY(0) scale(1.06, 0.94);
+  }
+
+  50% {
+    transform: translateY(-22px) scale(1);
+  }
+
+  100% {
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* 메인 웰컴 배지 등장 */
+.welcome {
+  animation: fadeUp 0.8s ease-out both;
+}
+
+/* 메인 제목 등장 */
+.main_title {
+  animation: fadeUp 0.8s ease-out 0.2s both;
+}
+
+/* 메인 소개글 등장 */
+.intro {
+  animation: fadeUp 0.8s ease-out 0.4s both;
+}
+
+/* 메인 버튼 등장 */
+.main_buttons {
+  animation: fadeUp 0.8s ease-out 0.6s both;
+}
+
+/* 메인 캐릭터 등장 및 반복 점프 */
+.main_character {
+  animation: fadeUp 0.6s ease-out 0.8s both,
+             bouncing 1.2s ease-in-out 1.4s infinite;
+}

@@ -8,15 +8,25 @@
   display: flex;
   justify-content: center;
   align-items: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1001;
 }
 
 /* 메뉴바 */
 .header {
+  width: 100%;
   height: 120px;
   padding: 0 80px;
   display: flex;
   justify-content: space-between;
   align-items: center;
+  position: fixed;
+  top: 63px;
+  left: 0;
+  z-index: 1000;
+  background-color: #FFFFFF;
 }
 
 .logo {
@@ -45,11 +55,28 @@
 
 /* 그라데이션 */
 .header_gradient {
+  width: 100%;
   height: 18px;
   background: linear-gradient(90deg,
       #FEDFE7 0%,
       #FFF9E7 50%,
       #E4F1FB 100%);
+  position: fixed;
+  top: 183px;
+  left: 0;
+  z-index: 999;
+}
+
+/* 고정 메뉴바 공간 확보 */
+body {
+  padding-top: 201px;
+}
+
+/* 섹션 이동 시 고정 메뉴바 공간 확보 */
+main,
+main section,
+#timeline_records {
+  scroll-margin-top: 201px;
 }
 
 /* 메인 영역 */
@@ -84,6 +111,11 @@ main {
   flex-direction: column;
   align-items: center;
   gap: 18px;
+}
+
+/* 메인 소개 배지 하단 여백 */
+.welcome {
+  margin-bottom: 18px;
 }
 
 /* 소개 문구 */
@@ -160,8 +192,9 @@ main {
 /* 작가 소개 버튼 */
 .about_buttons {
   display: flex;
+  justify-content: flex-start;
   align-items: center;
-  gap: 30px;
+  gap: 58px;
 }
 
 /* 오른쪽 콘텐츠 */
@@ -403,8 +436,9 @@ main {
 .character_more {
   margin-top: 30px;
   display: flex;
+  justify-content: flex-start;
   align-items: center;
-  gap: 24px;
+  gap: 58px;
 }
 
 /* 귀여운 세계 속 현실적인 일상 */
@@ -542,7 +576,7 @@ main {
 .timeline_buttons {
   display: flex;
   align-items: center;
-  gap: 24px;
+  gap: 58px;
   flex-shrink: 0;
 }
 
@@ -727,16 +761,16 @@ main {
 /* 애니메이션 이미지 */
 .anime_image {
   width: 1080px;
-  height: 563px;
+  height: auto;
   object-fit: contain;
-  margin: 18px 0 0;
+  margin: 18px auto 0;
 }
 
 /* 애니메이션 소개 카드 */
 .anime_cards {
   width: 100%;
   max-width: 864px;
-  margin: 42px auto 0;
+  margin: -30px auto 0;
   padding: 0;
   display: flex;
   align-items: stretch;
@@ -755,32 +789,13 @@ main {
 
 /* 애니메이션 소개 버튼 */
 .anime_buttons {
-  margin-top: 36px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 30px;
-}
-
-.anime_content {
-  gap: 0;
-}
-
-.anime_image {
-  display: block;
-  width: 1080px;
-  height: auto;
-  margin: 18px auto 0;
-}
-
-.anime_cards {
-  margin: -30px auto 0;
-  padding: 0;
-  gap: 43px;
-}
-
-.anime_buttons {
+  width: 100%;
+  max-width: 864px;
   margin: 36px auto 0;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 58px;
 }
 
 /* 스크린으로 확장된 치이카와의 세계 */
@@ -849,10 +864,19 @@ main {
 
 /* 영화 소개 버튼 */
 .movie_buttons {
-  margin-top: 60px;
+  width: 100%;
+  max-width: 882px;
+  margin-top: 36px;
   display: flex;
+  justify-content: flex-start;
   align-items: center;
-  gap: 30px;
+  gap: 58px;
+}
+
+/* 기존 버튼 크기 유지 */
+.anime_buttons > *,
+.movie_buttons > * {
+  flex: none;
 }
 
 /* 푸터 */
@@ -887,7 +911,7 @@ main {
   gap: 48px;
 }
 
-/* SNS 버튼 그룹 */
+/* SNS 버튼 */
 .footer_sns {
   display: flex;
   align-items: center;
@@ -908,53 +932,4 @@ main {
 .footer_sns_button img {
   width: 24px;
   height: 24px;
-}
-
-/* 메인 소개 배지 하단 여백 */
-.welcome {
-  margin-bottom: 18px;
-}
-
-/* 공통 버튼 그룹 간격 통일 */
-.main_buttons,
-.about_buttons,
-.character_more,
-.timeline_buttons,
-.anime_buttons,
-.movie_buttons {
-  gap: 58px;
-}
-
-/* 작가 소개 버튼 정렬 */
-.about_buttons {
-  justify-content: flex-start;
-}
-
-/* 캐릭터 소개 버튼 정렬 */
-.character_more {
-  justify-content: flex-start;
-}
-
-/* 애니메이션 버튼 정렬 */
-.anime_buttons {
-  width: 100%;
-  max-width: 864px;
-  margin: 36px auto 0;
-  justify-content: flex-start;
-  align-items: center;
-}
-
-/* 영화 버튼 정렬 */
-.movie_buttons {
-  width: 100%;
-  max-width: 882px;
-  margin-top: 36px;
-  justify-content: flex-start;
-  align-items: center;
-}
-
-/* 기존 버튼 크기 유지 */
-.anime_buttons > *,
-.movie_buttons > * {
-  flex: none;
 }
